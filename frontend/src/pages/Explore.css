@@ -1,0 +1,167 @@
+/* ================================
+   EXPLORE PAGE – BASE CANVAS
+================================ */
+.explorePage {
+  min-height: 100vh;
+  padding: 60px 40px;
+
+  /* NON-WHITE BASE */
+  background:
+    radial-gradient(circle at 15% 12%, rgba(99,102,241,0.14), transparent 40%),
+    radial-gradient(circle at 85% 18%, rgba(34,211,238,0.14), transparent 40%),
+    linear-gradient(180deg, #eef2f7 0%, #f3f6fb 60%, #f8fafc 100%);
+}
+
+/* ================================
+   HERO
+================================ */
+.exploreHero {
+  margin-bottom: 80px;
+  max-width: 920px;
+}
+
+.exploreHero h1 {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: -1.6px;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #4f46e5, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.exploreHero p {
+  margin-top: 14px;
+  font-size: 17px;
+  color: #64748b;
+  max-width: 560px;
+}
+
+/* ================================
+   PRODUCT ROW SURFACE (KEY FIX)
+================================ */
+.section {
+  margin-bottom: 96px;
+  padding: 28px 28px 32px;
+
+  /* DISTINCT ROW SURFACE */
+  background: linear-gradient(
+    180deg,
+    #f1f4f9,
+    #eef2f7
+  );
+
+  border-radius: 28px;
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.06);
+}
+
+/* ================================
+   SECTION HEADER
+================================ */
+.header {
+  margin-bottom: 20px;
+}
+
+.header h3 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: #0f172a;
+}
+
+/* ================================
+   HORIZONTAL LIST
+================================ */
+.list {
+  padding-bottom: 16px;
+}
+
+/* ================================
+   CARD – BRIGHTEST ELEMENT
+================================ */
+.card {
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #fbfdff
+  ) !important;
+
+  backdrop-filter: blur(20px);
+  border-radius: 22px;
+  border: 1px solid rgba(99,102,241,0.16);
+
+  box-shadow:
+    0 22px 48px rgba(0,0,0,0.10);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow:
+    0 40px 90px rgba(99,102,241,0.30);
+}
+
+/* ================================
+   IMAGE / ICON
+================================ */
+.card img {
+  transition: transform 0.45s ease;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+.iconPlaceholder {
+  height: 150px;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(99,102,241,0.18),
+    rgba(34,211,238,0.18)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #4338ca;
+}
+
+/* ================================
+   TEXT
+================================ */
+.name {
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #4338ca;
+}
+
+/* ================================
+   MOBILE
+================================ */
+@media (max-width: 768px) {
+  .explorePage {
+    padding: 44px 20px;
+  }
+
+  .exploreHero h1 {
+    font-size: 38px;
+  }
+
+  .section {
+    margin-bottom: 72px;
+    padding: 22px;
+  }
+}

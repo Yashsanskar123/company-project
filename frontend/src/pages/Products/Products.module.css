@@ -1,0 +1,398 @@
+/* =====================================================
+   PAGE WRAPPER
+===================================================== */
+
+.productsPage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+/* =====================================================
+   PAGE HEADING
+===================================================== */
+
+.productsPage h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+  letter-spacing: -0.4px;
+}
+
+/* =====================================================
+   HEADER ROW
+===================================================== */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+/* =====================================================
+   BACK BUTTON (POLISHED)
+===================================================== */
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 8px 14px;
+  border-radius: 999px;
+
+  background: rgba(99,102,241,0.08);
+  color: var(--accent);
+
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.backBtn:hover {
+  background: rgba(99,102,241,0.15);
+  transform: translateX(-2px);
+}
+
+/* =====================================================
+   MOOD HINT
+===================================================== */
+
+.moodHint {
+  color: var(--text-light);
+  font-size: 16px;
+  margin-bottom: 20px;
+  max-width: 640px;
+}
+
+/* =====================================================
+   SEARCH INPUT
+===================================================== */
+
+.search {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 18px;
+  margin-bottom: 36px;
+
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+
+  font-size: 14px;
+  color: #111827;
+  background-color: #ffffff;
+
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search::placeholder {
+  color: #9ca3af;
+}
+
+.search:focus {
+  border-color: #6366f1;
+  box-shadow:
+    0 0 0 3px rgba(99,102,241,0.25),
+    0 10px 26px rgba(99,102,241,0.2);
+}
+
+/* =====================================================
+   STATES
+===================================================== */
+
+.productsPage p {
+  margin: 40px 0;
+  font-size: 15px;
+  color: #6b7280;
+  padding: 32px 24px 60px;
+}
+
+/* =====================================================
+   PRODUCTS GRID
+===================================================== */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+/* =====================================================
+   PRODUCT CARD POLISH
+===================================================== */
+
+.grid > * {
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.grid > *:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 56px rgba(0,0,0,0.14);
+}
+
+/* =====================================================
+   UNIFORM PRODUCT TITLE HEIGHT
+===================================================== */
+
+.grid h3,
+.grid h4,
+.grid .title,
+.grid .productTitle {
+  line-height: 1.4;
+  min-height: 3.6em;
+  max-height: 3.6em;
+  overflow: hidden;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* =====================================================
+   DISCOVERY MODE
+===================================================== */
+
+.discovery {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.discovery h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--text-light);
+  font-size: 16px;
+  margin-bottom: 44px;
+}
+
+/* =====================================================
+   INTENT GRID
+===================================================== */
+
+.intentGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+}
+
+/* =====================================================
+   INTENT CARD
+===================================================== */
+
+.intentCard {
+  position: relative;
+  padding: 36px 28px;
+  border-radius: 24px;
+  cursor: pointer;
+  width: 280px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.95),
+    rgba(255,255,255,0.8)
+  );
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Glow */
+.intentCard::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 28px;
+  filter: blur(30px);
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+/* Hover */
+.intentCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(99,102,241,0.25);
+}
+
+.intentCard:hover::before {
+  opacity: 1;
+}
+
+/* Helper text */
+.intentCard::after {
+  content: "Explore products →";
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+/* =====================================================
+   COLOR VARIANTS
+===================================================== */
+
+.intentCard:nth-child(1)::before {
+  background: linear-gradient(135deg, #22c55e, #86efac);
+}
+
+.intentCard:nth-child(2)::before {
+  background: linear-gradient(135deg, #f59e0b, #fde68a);
+}
+
+.intentCard:nth-child(3)::before {
+  background: linear-gradient(135deg, #6366f1, #a5b4fc);
+}
+
+.intentCard:nth-child(4)::before {
+  background: linear-gradient(135deg, #ec4899, #fbcfe8);
+}
+
+.intentCard:nth-child(5)::before {
+  background: linear-gradient(135deg, #06b6d4, #67e8f9);
+}
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+:global(.dark) .productsPage h1 {
+  color: #e5e7eb;
+}
+
+:global(.dark) .search {
+  background-color: #020617;
+  border-color: #1e293b;
+  color: #e5e7eb;
+}
+
+:global(.dark) .productsPage p {
+  color: #94a3b8;
+}
+
+/* =========================================
+   PRODUCT CATALOGUES GRID
+========================================= */
+
+.catalogueGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* 3 per row */
+  gap: 28px;
+  margin-bottom: 60px;
+
+  
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .catalogueGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .catalogueGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Reduce catalogue card size impact */
+.catalogueGrid :global(.catalogueCard) {
+  padding: 18px;
+}
+
+/* Mini images tighter */
+.catalogueGrid :global(.catalogueGrid) {
+  gap: 12px;
+}
+
+/* Catalogue title spacing */
+.catalogueGrid :global(.catalogueTitle) {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+/* CTA spacing */
+.catalogueGrid :global(.catalogueCTA) {
+  margin-top: 14px;
+  font-size: 13px;
+}
+/* ==============================
+   CATALOGUE MODE – IMAGE FIX
+================================ */
+
+/* Outer catalogue card */
+.catalogueCard {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Grid inside catalogue */
+.catalogueGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* Each mini item */
+.catalogueItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* 🔥 IMAGE FIX */
+.catalogueItem img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  background: #f1f5f9;
+}
+
+/* Label below image */
+.catalogueItem span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* CTA */
+.catalogueCTA {
+  margin-top: 16px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: #6366f1;
+  cursor: pointer;
+  text-align: left;
+}

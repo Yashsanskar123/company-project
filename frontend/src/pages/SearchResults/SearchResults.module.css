@@ -1,0 +1,150 @@
+.page {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 36px;
+  padding: 110px 48px 80px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f8fafc 0%,
+      #ffffff 100%
+    );
+}
+
+
+/* LEFT FILTER PANEL */
+
+.filters {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 26px;
+  height: fit-content;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.08);
+}
+
+.filterTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.filterBlock {
+  margin-bottom: 26px;
+}
+
+.filterLabel {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.priceInputs {
+  display: flex;
+  gap: 10px;
+}
+
+.priceInputs input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.applyBtn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.clearBtn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 10px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.muted {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* RESULTS */
+
+.results {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.title span {
+  color: #6366f1;
+}
+
+/* SORT BAR */
+
+.sortBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sortBar span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sortBar select {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+/* GRID */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.info {
+  font-size: 15px;
+  color: #475569;
+}
+
+.error {
+  font-size: 15px;
+  color: #ef4444;
+}

@@ -1,0 +1,414 @@
+/* ============================
+   REVIEWS WRAPPER
+============================ */
+
+.reviewsWrapper {
+  margin-top: 80px;
+  padding-top: 40px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ============================
+   REVIEW SUMMARY
+============================ */
+
+.summary {
+  margin-bottom: 28px;
+}
+
+.ratingBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.star {
+  font-size: 24px;
+}
+
+.ratingValue {
+  font-size: 26px;
+}
+
+.outOf {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.reviewCount {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ============================
+   SENTIMENT BAR
+============================ */
+
+.sentiment {
+  margin: 32px 0;
+}
+
+.sentimentTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: var(--text-dark);
+}
+
+.sentimentRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #e5e7eb;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.positive {
+  background-color: #22c55e;
+}
+
+.neutral {
+  background-color: #f59e0b;
+}
+
+.negative {
+  background-color: #ef4444;
+}
+
+/* ============================
+   REVIEW LIST
+============================ */
+
+.reviewList {
+  margin-top: 36px;
+}
+
+.reviewTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: var(--text-dark);
+}
+
+.reviewCard {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background-color: #f9fafb;
+  margin-bottom: 14px;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.reviewer {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.reviewRating {
+  font-size: 14px;
+}
+
+.reviewText {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+/* ============================
+   DARK MODE SUPPORT
+============================ */
+
+:global(.dark) .reviewsWrapper {
+  border-color: #1e293b;
+}
+
+:global(.dark) .reviewCard {
+  background-color: #020617;
+}
+
+:global(.dark) .bar {
+  background-color: #1e293b;
+}
+.reviewHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.writeReviewBtn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+
+  box-shadow: 0 10px 24px rgba(99,102,241,0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.writeReviewBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(99,102,241,0.45);
+}
+
+.reviewFormPlaceholder {
+  margin: 24px 0;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f9fafb;
+  border: 1px dashed #c7d2fe;
+}
+
+.cancelBtn {
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: #6366f1;
+  cursor: pointer;
+  font-weight: 600;
+}
+/* ======================
+   MODAL OVERLAY
+====================== */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ======================
+   MODAL CARD
+====================== */
+
+.modal {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+  animation: popIn 0.25s ease;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modalTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* ======================
+   STAR RATING
+====================== */
+
+.starRow {
+  display: flex;
+  gap: 8px;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.star,
+.starActive {
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.star {
+  color: #d1d5db;
+}
+
+.starActive {
+  color: #facc15;
+}
+
+.star:hover,
+.starActive:hover {
+  transform: scale(1.2);
+}
+
+/* ======================
+   INPUTS
+====================== */
+
+.input,
+.textarea {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+/* ======================
+   ACTIONS
+====================== */
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.submitBtn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.reviewActions {
+  display: flex;
+  gap: 8px;
+}
+
+.reviewActions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  color: #6366f1;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #111827;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  z-index: 9999;
+}
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.reviewActions {
+  display: flex;
+  gap: 6px;
+}
+
+.reviewActions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.reviewActions button:hover {
+  opacity: 1;
+  transform: scale(1.15);
+}
+
+.reviewBody {
+  margin-top: 10px;
+}
+
+.reviewText {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  
+  white-space: normal !important;
+  display: block;
+}
+
+.viewMoreBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 6px;
+  color: #6366f1;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.readMoreReviews {
+  margin-top: 18px;
+  background: none;
+  border: none;
+  color: #6366f1;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fakeBadge {
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+  cursor: help;
+}

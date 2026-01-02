@@ -1,0 +1,403 @@
+product_id,product_name,category,discounted_price,actual_price,discount_percentage,rating,rating_count,img_link,review_id,review_title,review_content,user_id,user_name
+SYN360B1ABEFD,T-Shirt (Fashion),Fashion,₹2791,₹3988,30%,3.8,919,https://placehold.co/400x400,ba941c086609449b9e9126115fb5c799,Good quality,Quality is decent for the price,f5be86fa,Sahil
+SYN360B1ABEFD,T-Shirt (Fashion),Fashion,₹2791,₹3988,30%,3.8,919,https://placehold.co/400x400,e8d7a4d1d2494b7f9143bec313803de8,Average product,Really liked this product,2b436d06,Sahil
+SYN360B1ABEFD,T-Shirt (Fashion),Fashion,₹2791,₹3988,30%,3.8,919,https://placehold.co/400x400,6ad3d2c4b6154e89843bf91e13776ee2,Good quality,Really liked this product,18fbc91a,Amit
+SYN6BB12EAA27,Sneakers (Fashion),Fashion,₹977,₹1397,30%,3.9,240,https://placehold.co/400x400,9a2747377987477ea4d13eafca18841d,Good quality,Really liked this product,5e664047,Riya
+SYN273F65A46A,T-Shirt (Fashion),Fashion,₹529,₹757,30%,3.9,1532,https://placehold.co/400x400,a74ecb345dad43ae981eacb9f101edf0,Worth the money,Quality is decent for the price,6b1e9541,Neha
+SYNA40BEEBF65,T-Shirt (Fashion),Fashion,₹4384,₹4872,10%,3.6,525,https://placehold.co/400x400,69688f8181394660b4ef432832bfe74b,Good quality,Could be better but okay,5ae927ad,Neha
+SYNA40BEEBF65,T-Shirt (Fashion),Fashion,₹4384,₹4872,10%,3.6,525,https://placehold.co/400x400,ca3e7b801b224f8095a98f928b835593,Worth the money,Quality is decent for the price,310c7b36,Neha
+SYNA40BEEBF65,T-Shirt (Fashion),Fashion,₹4384,₹4872,10%,3.6,525,https://placehold.co/400x400,eacdfd6044824fdfa57ed84d9acea999,Worth the money,Could be better but okay,448573d8,Karan
+SYN697585DC8D,Sneakers (Fashion),Fashion,₹1269,₹1587,20%,3.9,707,https://placehold.co/400x400,f20c30f527c448eeb74e1431964b9dd7,Worth the money,Really liked this product,66678a70,Riya
+SYN697585DC8D,Sneakers (Fashion),Fashion,₹1269,₹1587,20%,3.9,707,https://placehold.co/400x400,453a34e96ea04dd2ad8a9aab024a943c,Good quality,Really liked this product,e9ddedfd,Karan
+SYN697585DC8D,Sneakers (Fashion),Fashion,₹1269,₹1587,20%,3.9,707,https://placehold.co/400x400,ddf17330bbf24e799cfe4e200c87594d,Good quality,Really liked this product,41d15bb0,Karan
+SYNDB9B971910,Kurti (Fashion),Fashion,₹1144,₹1908,40%,3.6,294,https://placehold.co/400x400,e7063fc4b07c497aa6042bc4369d3c36,Average product,Really liked this product,25a2fc52,Karan
+SYNDB9B971910,Kurti (Fashion),Fashion,₹1144,₹1908,40%,3.6,294,https://placehold.co/400x400,a97d5dd3c70047f4ad12f381bacf7e5d,Average product,Could be better but okay,e396c4ce,Sahil
+SYNDB9B971910,Kurti (Fashion),Fashion,₹1144,₹1908,40%,3.6,294,https://placehold.co/400x400,383068264d5a445db450f4f7d7feeda2,Average product,Really liked this product,20f8d64d,Sahil
+SYNAAC6401A12,Sneakers (Fashion),Fashion,₹1092,₹1365,20%,4.7,1319,https://placehold.co/400x400,c34502f3e1a246cb9c997b8d607e6512,Average product,Could be better but okay,678e6d10,Karan
+SYN3672B630CB,Kurti (Fashion),Fashion,₹852,₹1218,30%,4.5,1108,https://placehold.co/400x400,ed70a698d76240dda87034b741087e86,Good quality,Could be better but okay,2b5f82d1,Karan
+SYN3672B630CB,Kurti (Fashion),Fashion,₹852,₹1218,30%,4.5,1108,https://placehold.co/400x400,b63731d10bb34b58bf6a34924c384cfc,Average product,Really liked this product,4911b731,Neha
+SYNB3029EC1F3,T-Shirt (Fashion),Fashion,₹2787,₹4646,40%,4.1,1780,https://placehold.co/400x400,baf60d403df44a598220356796d769ba,Worth the money,Could be better but okay,612d84ee,Amit
+SYNB3029EC1F3,T-Shirt (Fashion),Fashion,₹2787,₹4646,40%,4.1,1780,https://placehold.co/400x400,3a4261ff591844ecb4928fe8d06b0035,Average product,Really liked this product,f171ba16,Sahil
+SYN5F1EE605CB,Sneakers (Fashion),Fashion,₹2264,₹2516,10%,4.5,1272,https://placehold.co/400x400,041f723d4a3d40d1ba30721c3ea00657,Good quality,Quality is decent for the price,a98d3894,Riya
+SYN5F1EE605CB,Sneakers (Fashion),Fashion,₹2264,₹2516,10%,4.5,1272,https://placehold.co/400x400,40d227e9b9a84d00a07dbe162afc550b,Good quality,Could be better but okay,15dc667d,Neha
+SYN5F1EE605CB,Sneakers (Fashion),Fashion,₹2264,₹2516,10%,4.5,1272,https://placehold.co/400x400,3246cb4006fa4d1abeb99cffd4d574b2,Good quality,Really liked this product,b97ec76e,Neha
+SYN72F8B19AD3,Kurti (Fashion),Fashion,₹1206,₹2011,40%,4.5,376,https://placehold.co/400x400,07303f70e99f489ab8c3904ddba306d8,Good quality,Quality is decent for the price,3e1edafd,Sahil
+SYNA7A5D4F629,Jeans (Fashion),Fashion,₹1144,₹1144,0%,4.2,1797,https://placehold.co/400x400,11a1b8b229554e71bc938402db6453a2,Average product,Really liked this product,3ac8c5be,Riya
+SYNA7A5D4F629,Jeans (Fashion),Fashion,₹1144,₹1144,0%,4.2,1797,https://placehold.co/400x400,423b86f728c540aa862de6e3efa67d83,Average product,Really liked this product,0d016fb5,Sahil
+SYNA7A5D4F629,Jeans (Fashion),Fashion,₹1144,₹1144,0%,4.2,1797,https://placehold.co/400x400,ddc271af5cf541be85b3331fc912e4ef,Worth the money,Could be better but okay,210bc5fd,Sahil
+SYNA5AEDB08BE,Sneakers (Fashion),Fashion,₹2732,₹2732,0%,4.5,1976,https://placehold.co/400x400,dff05ffe0481408fa4efc624c979e2e8,Worth the money,Could be better but okay,802f800a,Riya
+SYN06E0C9E9DB,Kurti (Fashion),Fashion,₹2375,₹2969,20%,4.6,1695,https://placehold.co/400x400,6688cb8cb2354bf2bbd7c3895bf1c4f6,Good quality,Quality is decent for the price,3c8366b1,Karan
+SYN471FDB6DC2,Kurti (Fashion),Fashion,₹2929,₹3255,10%,4.8,1536,https://placehold.co/400x400,642fef4c129b4d8b861ee93013d0a34e,Good quality,Quality is decent for the price,a029d40e,Sahil
+SYN9AC08FCCB0,Jeans (Fashion),Fashion,₹1888,₹1888,0%,4.1,1312,https://placehold.co/400x400,04a1aa5a34ee4280a90afd4670b9a66d,Good quality,Could be better but okay,6d4e4d8e,Riya
+SYN9AC08FCCB0,Jeans (Fashion),Fashion,₹1888,₹1888,0%,4.1,1312,https://placehold.co/400x400,3de2e4ab33bb48d8836e666f9140b56c,Average product,Quality is decent for the price,14dd2d34,Sahil
+SYN4E8B54A2C2,Kurti (Fashion),Fashion,₹1039,₹1155,10%,4.6,118,https://placehold.co/400x400,0f2c83e52e0e4a62b3a564faf8200449,Worth the money,Could be better but okay,d733db4c,Karan
+SYN4E8B54A2C2,Kurti (Fashion),Fashion,₹1039,₹1155,10%,4.6,118,https://placehold.co/400x400,73b55e290691458b8bb86bdf14ad6425,Good quality,Really liked this product,6113300d,Karan
+SYN4E8B54A2C2,Kurti (Fashion),Fashion,₹1039,₹1155,10%,4.6,118,https://placehold.co/400x400,3dfaa1ef50284298891cd891e922459d,Worth the money,Quality is decent for the price,cff4a9a7,Sahil
+SYNF743F913A5,Jeans (Fashion),Fashion,₹2032,₹3388,40%,4.3,698,https://placehold.co/400x400,5cfb66f28ffc40199ea823c9b2ccd7a4,Average product,Quality is decent for the price,01f5df40,Riya
+SYNF743F913A5,Jeans (Fashion),Fashion,₹2032,₹3388,40%,4.3,698,https://placehold.co/400x400,b1b9c66c4c4c46c487ccb1c1bec1e872,Good quality,Really liked this product,c76ce2dd,Riya
+SYN3547AD9329,Jeans (Fashion),Fashion,₹844,₹1056,20%,4.0,1620,https://placehold.co/400x400,6b889298dae3485eb37cada79b9ecaaf,Average product,Really liked this product,754b7442,Neha
+SYN3547AD9329,Jeans (Fashion),Fashion,₹844,₹1056,20%,4.0,1620,https://placehold.co/400x400,23bdc21b9e9e4ee8840ed688dac8d3bc,Worth the money,Really liked this product,b65fb395,Sahil
+SYN3547AD9329,Jeans (Fashion),Fashion,₹844,₹1056,20%,4.0,1620,https://placehold.co/400x400,ebafdad5d6c348f3914d40865c6be87e,Good quality,Could be better but okay,638f32c6,Neha
+SYN8B4061E97D,Jeans (Fashion),Fashion,₹3025,₹3362,10%,3.6,899,https://placehold.co/400x400,48202d09e643405e9f8549790578eec4,Worth the money,Really liked this product,f42d05b8,Riya
+SYNE0BC8EF364,Sneakers (Fashion),Fashion,₹2055,₹3425,40%,3.9,1138,https://placehold.co/400x400,0e2cbe62099442a18e8d8d209453eac1,Good quality,Really liked this product,707d7b95,Amit
+SYNE0BC8EF364,Sneakers (Fashion),Fashion,₹2055,₹3425,40%,3.9,1138,https://placehold.co/400x400,424cf361df484c49a413911b25e20ea3,Worth the money,Really liked this product,098eeb38,Riya
+SYNE0BC8EF364,Sneakers (Fashion),Fashion,₹2055,₹3425,40%,3.9,1138,https://placehold.co/400x400,f6b708a14afb420780aae321f98f34c0,Good quality,Could be better but okay,3e8fc67b,Neha
+SYN96222A315E,Jeans (Fashion),Fashion,₹2562,₹2562,0%,4.0,649,https://placehold.co/400x400,6b722a1402394ceb9da3df39db92de2a,Good quality,Quality is decent for the price,2b17e8ce,Neha
+SYN96222A315E,Jeans (Fashion),Fashion,₹2562,₹2562,0%,4.0,649,https://placehold.co/400x400,97f6107771fa4eef8162396474ac5c51,Worth the money,Could be better but okay,7d828b6a,Amit
+SYN96222A315E,Jeans (Fashion),Fashion,₹2562,₹2562,0%,4.0,649,https://placehold.co/400x400,141a9c2ea8124eeb94a0d2099023de79,Good quality,Really liked this product,25e43214,Karan
+SYND31EAAEB35,Jeans (Fashion),Fashion,₹2400,₹3001,20%,4.3,1632,https://placehold.co/400x400,64b426c408de4d48a3ebea3532d3b1f1,Good quality,Quality is decent for the price,2718f033,Neha
+SYN77682692A9,T-Shirt (Fashion),Fashion,₹1359,₹2265,40%,4.8,923,https://placehold.co/400x400,dd0e213017c344918a26edfc716ef27b,Average product,Quality is decent for the price,b9b46e5b,Sahil
+SYN77682692A9,T-Shirt (Fashion),Fashion,₹1359,₹2265,40%,4.8,923,https://placehold.co/400x400,b510d3e06fbf4502a15ebd319bc66631,Average product,Really liked this product,baf03ecd,Neha
+SYND262CCAFF2,Kurti (Fashion),Fashion,₹3198,₹3198,0%,4.3,1575,https://placehold.co/400x400,5119cd587b5645bdafdf63d2755f4ed8,Average product,Really liked this product,fd371aa3,Neha
+SYND262CCAFF2,Kurti (Fashion),Fashion,₹3198,₹3198,0%,4.3,1575,https://placehold.co/400x400,bdd92bd35bea4fd49a5507753547a01f,Worth the money,Could be better but okay,611dcf05,Riya
+SYNA8E2DAF708,Kurti (Fashion),Fashion,₹2401,₹3430,30%,3.8,1618,https://placehold.co/400x400,8d5e2d9dbba44f46be9369472e78fc64,Average product,Quality is decent for the price,d5b03b24,Riya
+SYN8AD11BA015,Jeans (Fashion),Fashion,₹1056,₹1761,40%,4.1,568,https://placehold.co/400x400,0b6f867f8e6b48048aea442c38fba9e7,Average product,Quality is decent for the price,fbe46f0c,Karan
+SYN8AD11BA015,Jeans (Fashion),Fashion,₹1056,₹1761,40%,4.1,568,https://placehold.co/400x400,310348807c5047c49270177bca377ad4,Average product,Could be better but okay,1856f379,Riya
+SYN8AD11BA015,Jeans (Fashion),Fashion,₹1056,₹1761,40%,4.1,568,https://placehold.co/400x400,774f297e643b45a28d5cd6c9c332d4a1,Average product,Really liked this product,9d2d7112,Riya
+SYN0C8456EE06,T-Shirt (Fashion),Fashion,₹1280,₹1280,0%,3.5,593,https://placehold.co/400x400,1b9279f73b544ffa99f3cfaaba790280,Average product,Really liked this product,4c223825,Riya
+SYN0C8456EE06,T-Shirt (Fashion),Fashion,₹1280,₹1280,0%,3.5,593,https://placehold.co/400x400,e59c58a8f8004dd0bce2cb94464068e6,Average product,Could be better but okay,812352d3,Karan
+SYNA14B91F7C9,Sneakers (Fashion),Fashion,₹2280,₹3258,30%,4.4,1056,https://placehold.co/400x400,ecfb2d36123e449fba5ec75ca0556706,Average product,Really liked this product,04e40fd7,Karan
+SYNA14B91F7C9,Sneakers (Fashion),Fashion,₹2280,₹3258,30%,4.4,1056,https://placehold.co/400x400,56c766e78f8841f9b96c0420992f4f6d,Average product,Really liked this product,241ed6c6,Karan
+SYN8C6916B186,T-Shirt (Fashion),Fashion,₹1696,₹2828,40%,3.6,238,https://placehold.co/400x400,3b1de2ac9b4a41ceae75982e303ce5af,Average product,Could be better but okay,009ac267,Amit
+SYNFF48B48874,Sneakers (Fashion),Fashion,₹2814,₹2814,0%,4.1,68,https://placehold.co/400x400,3f3554e21c3841d6982701197890faa5,Average product,Quality is decent for the price,99ac57e8,Riya
+SYNFF48B48874,Sneakers (Fashion),Fashion,₹2814,₹2814,0%,4.1,68,https://placehold.co/400x400,c58a6db37ac442ec8a47beba2961b23e,Good quality,Really liked this product,6bcf2681,Karan
+SYNFF48B48874,Sneakers (Fashion),Fashion,₹2814,₹2814,0%,4.1,68,https://placehold.co/400x400,73ee75ab96e84a8484095b0902be98be,Good quality,Quality is decent for the price,6bb876e0,Sahil
+SYNB9FC969E07,Kurti (Fashion),Fashion,₹1494,₹1868,20%,4.2,1400,https://placehold.co/400x400,8faf1e87bcdb4e3085f883a1909d7684,Average product,Could be better but okay,430da550,Sahil
+SYN15BEE7ED0F,Jeans (Fashion),Fashion,₹1378,₹1532,10%,4.2,1392,https://placehold.co/400x400,4f9cef0869294b9d8ac79a4314a4ca9f,Good quality,Quality is decent for the price,a70ac40f,Sahil
+SYN15BEE7ED0F,Jeans (Fashion),Fashion,₹1378,₹1532,10%,4.2,1392,https://placehold.co/400x400,49a3260ebbd2491581ff58c3721aa8df,Worth the money,Could be better but okay,2cd0d789,Sahil
+SYND78F136461,Kurti (Fashion),Fashion,₹1365,₹1950,30%,3.5,618,https://placehold.co/400x400,366d7758787e4081af867cfb54ec20e2,Good quality,Really liked this product,2f037b07,Karan
+SYND78F136461,Kurti (Fashion),Fashion,₹1365,₹1950,30%,3.5,618,https://placehold.co/400x400,cd9a20cfa3c4464aba131b4f7aaaaab1,Good quality,Quality is decent for the price,154813b3,Riya
+SYND78F136461,Kurti (Fashion),Fashion,₹1365,₹1950,30%,3.5,618,https://placehold.co/400x400,c6885e2586e94cc09d29888853227f36,Average product,Could be better but okay,5cae14e0,Amit
+SYNA1693A39BC,Kurti (Fashion),Fashion,₹2431,₹2702,10%,4.7,1926,https://placehold.co/400x400,eed13fb30113430797beacc7603ed90e,Good quality,Could be better but okay,e208c006,Riya
+SYN7D08DF8026,Kurti (Fashion),Fashion,₹1094,₹1563,30%,4.7,1455,https://placehold.co/400x400,c6d7eb7526f4477985c28ce0df5c92f2,Average product,Could be better but okay,db4f9018,Riya
+SYN7D08DF8026,Kurti (Fashion),Fashion,₹1094,₹1563,30%,4.7,1455,https://placehold.co/400x400,37ed5f1f19fb4fd69e5e48c92dc1da35,Worth the money,Quality is decent for the price,afcad44c,Amit
+SYN606462A7BD,Sneakers (Fashion),Fashion,₹1040,₹1156,10%,4.4,1536,https://placehold.co/400x400,e1f0f47fbb4a4c9d80fb02db5e625d4e,Average product,Could be better but okay,e877df06,Riya
+SYN606462A7BD,Sneakers (Fashion),Fashion,₹1040,₹1156,10%,4.4,1536,https://placehold.co/400x400,02f606a6bd3f4de6b854f6ba8a369ce7,Average product,Could be better but okay,e2e3cf11,Neha
+SYN606462A7BD,Sneakers (Fashion),Fashion,₹1040,₹1156,10%,4.4,1536,https://placehold.co/400x400,a58d543d090d4ea4847f6ef4b27b70b3,Worth the money,Really liked this product,5db7b6dc,Amit
+SYN3349A1DE43,T-Shirt (Fashion),Fashion,₹3486,₹4981,30%,4.7,42,https://placehold.co/400x400,29f3634948a74e678e588e72c6d8fad2,Good quality,Really liked this product,e8ec9a47,Karan
+SYN8E1D5BE892,Jeans (Fashion),Fashion,₹362,₹518,30%,4.7,654,https://placehold.co/400x400,115199c1428943d38e2013a22246e849,Good quality,Could be better but okay,e5896467,Sahil
+SYN8E1D5BE892,Jeans (Fashion),Fashion,₹362,₹518,30%,4.7,654,https://placehold.co/400x400,ce88c7e8f5be4cb8876ad66ee37a2ac9,Average product,Quality is decent for the price,79db168f,Amit
+SYNA2388E5B69,Jeans (Fashion),Fashion,₹2705,₹3006,10%,3.6,1940,https://placehold.co/400x400,9ddd2df1c24f4c5ab4e28b7fe28a5d55,Good quality,Quality is decent for the price,17342273,Karan
+SYN9ACADDEB5B,Basmati Rice (Groceries),Groceries,₹3683,₹4093,10%,4.1,1790,https://placehold.co/400x400,8144ecb594f345659e8f6fd65b67b8c4,Good quality,Quality is decent for the price,df603085,Amit
+SYN9ACADDEB5B,Basmati Rice (Groceries),Groceries,₹3683,₹4093,10%,4.1,1790,https://placehold.co/400x400,d3cff0d63c874bde80d8522cb1bd99e7,Good quality,Quality is decent for the price,8cb62164,Karan
+SYNAF8BB6032E,Olive Oil (Groceries),Groceries,₹2225,₹3709,40%,4.0,1516,https://placehold.co/400x400,9a1ec4e2c7734d0e8b56b9ae2bdb3644,Good quality,Could be better but okay,862152f3,Karan
+SYNAF8BB6032E,Olive Oil (Groceries),Groceries,₹2225,₹3709,40%,4.0,1516,https://placehold.co/400x400,cc97ff1d139d479f8a7b779998e06f63,Average product,Really liked this product,c48f56f1,Neha
+SYNAF8BB6032E,Olive Oil (Groceries),Groceries,₹2225,₹3709,40%,4.0,1516,https://placehold.co/400x400,26838d4f595f4f63ac41b7a303e3bc32,Good quality,Quality is decent for the price,26e0de54,Sahil
+SYNF0328F1BFD,Dry Fruits (Groceries),Groceries,₹1929,₹2144,10%,4.7,1404,https://placehold.co/400x400,89549a2410564a8887594b8955dfcc13,Average product,Really liked this product,2c29d9c8,Amit
+SYNEE5FFBC7C2,Dry Fruits (Groceries),Groceries,₹1679,₹1679,0%,4.3,215,https://placehold.co/400x400,a155729ed60a41238311c8276ca42540,Good quality,Could be better but okay,95e96380,Karan
+SYNEE5FFBC7C2,Dry Fruits (Groceries),Groceries,₹1679,₹1679,0%,4.3,215,https://placehold.co/400x400,7c62bd43f2414103a1db5cc1d405a217,Worth the money,Quality is decent for the price,59b3b086,Neha
+SYN96D047F20D,Basmati Rice (Groceries),Groceries,₹3889,₹3889,0%,3.8,742,https://placehold.co/400x400,cc3eb1a1ae38448c9963b9749a7c055c,Average product,Quality is decent for the price,41938377,Neha
+SYNB59D080F50,Basmati Rice (Groceries),Groceries,₹2282,₹3261,30%,3.9,365,https://placehold.co/400x400,c56d5eb3d76841828db4d454304dc6eb,Good quality,Really liked this product,a4c3f47d,Amit
+SYN2ACAAA36F6,Olive Oil (Groceries),Groceries,₹1283,₹1426,10%,4.0,1450,https://placehold.co/400x400,5a4e0381d6614d8a92a460d36d8cdf65,Worth the money,Quality is decent for the price,cdd0bccb,Sahil
+SYN2D63DC8103,Olive Oil (Groceries),Groceries,₹4065,₹4517,10%,3.6,1660,https://placehold.co/400x400,3fd831ef76f5490da79b9e1f5a5fcbcb,Average product,Could be better but okay,5a9a4324,Amit
+SYNEC2CAE9DFB,Dry Fruits (Groceries),Groceries,₹1317,₹2196,40%,3.9,1687,https://placehold.co/400x400,674e5e8e9fc54205a17785c5ccb8853d,Average product,Really liked this product,b51f590c,Karan
+SYN025F5D95E4,Dry Fruits (Groceries),Groceries,₹2828,₹2828,0%,3.7,1294,https://placehold.co/400x400,98eff7c62fb74ca5a65a3ce619a50901,Average product,Quality is decent for the price,208dd7e7,Neha
+SYN025F5D95E4,Dry Fruits (Groceries),Groceries,₹2828,₹2828,0%,3.7,1294,https://placehold.co/400x400,eb060c7f0084431f8c933df87d0a80ad,Worth the money,Quality is decent for the price,b2a39048,Karan
+SYN025F5D95E4,Dry Fruits (Groceries),Groceries,₹2828,₹2828,0%,3.7,1294,https://placehold.co/400x400,a21e01f090f54a2c91b01875dbe4cbea,Good quality,Really liked this product,39c6c83c,Sahil
+SYN5DBAA01383,Olive Oil (Groceries),Groceries,₹1042,₹1158,10%,4.7,382,https://placehold.co/400x400,28bc3da98fca4674a00c291c0d213014,Good quality,Really liked this product,a6fc6a50,Amit
+SYN5DBAA01383,Olive Oil (Groceries),Groceries,₹1042,₹1158,10%,4.7,382,https://placehold.co/400x400,195510e51d4f44f49564c1a4f6088565,Average product,Quality is decent for the price,b024aa30,Sahil
+SYN1596471E65,Dry Fruits (Groceries),Groceries,₹3585,₹4482,20%,3.9,1609,https://placehold.co/400x400,261549421c7d4850882b24087ae0d777,Average product,Could be better but okay,25681b37,Karan
+SYN1596471E65,Dry Fruits (Groceries),Groceries,₹3585,₹4482,20%,3.9,1609,https://placehold.co/400x400,3e86a033936f4475819412a22c289931,Good quality,Could be better but okay,0be19226,Riya
+SYN66A58CCC30,Basmati Rice (Groceries),Groceries,₹2555,₹2555,0%,3.7,1324,https://placehold.co/400x400,2677f5d620f140b89ea64ad07405829e,Worth the money,Quality is decent for the price,e2354754,Riya
+SYNF57759FDC0,Basmati Rice (Groceries),Groceries,₹4356,₹4841,10%,4.0,719,https://placehold.co/400x400,8bed90e020254c7d8239f86854c5248f,Average product,Quality is decent for the price,a3a4969e,Riya
+SYNC3B7FA514B,Basmati Rice (Groceries),Groceries,₹4386,₹4874,10%,3.9,1613,https://placehold.co/400x400,6f3e75bf41034a62a2b02eda692e8a76,Average product,Could be better but okay,3a05c53f,Neha
+SYNC3B7FA514B,Basmati Rice (Groceries),Groceries,₹4386,₹4874,10%,3.9,1613,https://placehold.co/400x400,01009846912843b5912877b2cde50366,Good quality,Could be better but okay,ea2f497c,Riya
+SYND61E0CDF79,Dry Fruits (Groceries),Groceries,₹1557,₹1731,10%,4.0,112,https://placehold.co/400x400,a2a05465f2e1454ea8c0191e28997622,Good quality,Really liked this product,bc3eb3a7,Sahil
+SYN670651A797,Basmati Rice (Groceries),Groceries,₹532,₹666,20%,4.4,1811,https://placehold.co/400x400,10db61e24c864a70b000a7b00cf74397,Worth the money,Really liked this product,a0dc3401,Neha
+SYN670651A797,Basmati Rice (Groceries),Groceries,₹532,₹666,20%,4.4,1811,https://placehold.co/400x400,5505be623f7d4854897bf958d4c91359,Worth the money,Quality is decent for the price,f3e9f866,Neha
+SYN670651A797,Basmati Rice (Groceries),Groceries,₹532,₹666,20%,4.4,1811,https://placehold.co/400x400,afafb4a42e9f4e3792ee310665129467,Good quality,Really liked this product,dc188bb5,Neha
+SYN465BF9ED49,Olive Oil (Groceries),Groceries,₹3833,₹3833,0%,4.4,258,https://placehold.co/400x400,b1fb4b0152234e4ea6ffd1f7e891c2f0,Average product,Could be better but okay,72dce369,Neha
+SYNDA71D3312A,Dry Fruits (Groceries),Groceries,₹2048,₹2276,10%,4.2,770,https://placehold.co/400x400,520aadc3e0534cd2bfc67d564183f261,Worth the money,Really liked this product,8f76f966,Karan
+SYNDA71D3312A,Dry Fruits (Groceries),Groceries,₹2048,₹2276,10%,4.2,770,https://placehold.co/400x400,6836d12929c04fc093ed4133135cf3cb,Good quality,Really liked this product,80c3e4f2,Amit
+SYNDA71D3312A,Dry Fruits (Groceries),Groceries,₹2048,₹2276,10%,4.2,770,https://placehold.co/400x400,9814268e5303417bb71555ea0b701306,Average product,Really liked this product,d39266b0,Sahil
+SYNBDDF2D7F6C,Dry Fruits (Groceries),Groceries,₹715,₹795,10%,3.9,1805,https://placehold.co/400x400,b041589757924093a23e8c72db33f461,Average product,Could be better but okay,457aedc1,Karan
+SYNBDDF2D7F6C,Dry Fruits (Groceries),Groceries,₹715,₹795,10%,3.9,1805,https://placehold.co/400x400,1663a376fd4d42e28c358d3279aa2059,Worth the money,Really liked this product,f4a14f07,Riya
+SYN362CF1A9CE,Basmati Rice (Groceries),Groceries,₹1220,₹1526,20%,3.8,144,https://placehold.co/400x400,e23a3e8adb6549d597bc51fd97269a4b,Average product,Quality is decent for the price,eb93d1de,Amit
+SYN362CF1A9CE,Basmati Rice (Groceries),Groceries,₹1220,₹1526,20%,3.8,144,https://placehold.co/400x400,219c0583799c4f9d99f5f07cafbcfae1,Worth the money,Really liked this product,5d17e398,Riya
+SYNAF2E88CCFC,Olive Oil (Groceries),Groceries,₹3892,₹3892,0%,3.6,1534,https://placehold.co/400x400,403bf3f22b0d4b06a1fb0072c6f46350,Worth the money,Really liked this product,73fa19d7,Sahil
+SYNAF2E88CCFC,Olive Oil (Groceries),Groceries,₹3892,₹3892,0%,3.6,1534,https://placehold.co/400x400,d52db0a7226f4032ab906e3ed68eb092,Average product,Could be better but okay,c4a9c006,Neha
+SYN903CB2E784,Dry Fruits (Groceries),Groceries,₹1702,₹2838,40%,4.7,596,https://placehold.co/400x400,b756371a4e1a47419dc76cfc7f874149,Good quality,Quality is decent for the price,0751fa9c,Karan
+SYN903CB2E784,Dry Fruits (Groceries),Groceries,₹1702,₹2838,40%,4.7,596,https://placehold.co/400x400,9b48f9cf297c401a8abd4321e5f38f06,Worth the money,Could be better but okay,bd17c5b9,Amit
+SYN903CB2E784,Dry Fruits (Groceries),Groceries,₹1702,₹2838,40%,4.7,596,https://placehold.co/400x400,f82e36d0eeda4015bc4217dac824147c,Worth the money,Really liked this product,f57aecac,Riya
+SYN9F39238D0C,Olive Oil (Groceries),Groceries,₹3265,₹3628,10%,4.0,532,https://placehold.co/400x400,cb9364dae6eb444fa25ddb7bd10bc3e9,Good quality,Quality is decent for the price,179d286c,Karan
+SYN1950691339,Dry Fruits (Groceries),Groceries,₹1848,₹2310,20%,4.2,1725,https://placehold.co/400x400,961822376e3e4dc6a4cc9fde7794c6b0,Average product,Quality is decent for the price,835cdbb0,Neha
+SYN1950691339,Dry Fruits (Groceries),Groceries,₹1848,₹2310,20%,4.2,1725,https://placehold.co/400x400,3f10119efb3c4114a25efc286ed8dfc4,Worth the money,Quality is decent for the price,107a7cf1,Amit
+SYN7182FB382A,Olive Oil (Groceries),Groceries,₹2418,₹3023,20%,4.8,483,https://placehold.co/400x400,e3d1dc5bad714fde918275161ac344e5,Good quality,Really liked this product,880a7fc5,Karan
+SYN978CC287CB,Dry Fruits (Groceries),Groceries,₹1429,₹1588,10%,3.7,411,https://placehold.co/400x400,9713d609172b44a3bc5c8fc8acadc642,Worth the money,Quality is decent for the price,7b4aa526,Riya
+SYN527C4FC0B8,Olive Oil (Groceries),Groceries,₹4194,₹4661,10%,4.1,92,https://placehold.co/400x400,e1f3e74c4c184ea6861b8fbcb016f391,Worth the money,Quality is decent for the price,85e13393,Riya
+SYN527C4FC0B8,Olive Oil (Groceries),Groceries,₹4194,₹4661,10%,4.1,92,https://placehold.co/400x400,68472f7392a44dd7bcab824387a96bb8,Average product,Quality is decent for the price,ba6608b6,Sahil
+SYN45FFB2F162,Dry Fruits (Groceries),Groceries,₹4260,₹4734,10%,4.4,724,https://placehold.co/400x400,93f2f8ebcdbb4249b1069a1d5185d4c1,Good quality,Could be better but okay,578c25aa,Neha
+SYNE275805CDD,Olive Oil (Groceries),Groceries,₹1264,₹1806,30%,4.4,1337,https://placehold.co/400x400,49b588f3e89c46959ce06e7aed77beaf,Worth the money,Could be better but okay,b9225eae,Riya
+SYNE275805CDD,Olive Oil (Groceries),Groceries,₹1264,₹1806,30%,4.4,1337,https://placehold.co/400x400,95e1c548d13a4a2c8ac9217c2868c9c5,Worth the money,Could be better but okay,55e0e85c,Amit
+SYNE275805CDD,Olive Oil (Groceries),Groceries,₹1264,₹1806,30%,4.4,1337,https://placehold.co/400x400,c95ddedf79ff49148c5c21a3f772f847,Average product,Quality is decent for the price,56148421,Amit
+SYNF74F4524C6,Basmati Rice (Groceries),Groceries,₹1630,₹2329,30%,4.7,1698,https://placehold.co/400x400,0aeb32d1e8b140d9b8b1d46385e2a225,Average product,Really liked this product,e39a1abe,Riya
+SYNC843570863,Basmati Rice (Groceries),Groceries,₹1641,₹1641,0%,3.6,1515,https://placehold.co/400x400,6a0669c967c948e2b832f8363fcc7d39,Worth the money,Could be better but okay,abb5aadc,Riya
+SYNC843570863,Basmati Rice (Groceries),Groceries,₹1641,₹1641,0%,3.6,1515,https://placehold.co/400x400,12b5af9089884540bae86162e7ca5426,Good quality,Really liked this product,ec0f000c,Neha
+SYNC37C2CC58C,Dry Fruits (Groceries),Groceries,₹1672,₹2389,30%,4.3,975,https://placehold.co/400x400,8a8307e687d54de68bc6ff4d93b2d961,Average product,Could be better but okay,b4aa305d,Karan
+SYNC37C2CC58C,Dry Fruits (Groceries),Groceries,₹1672,₹2389,30%,4.3,975,https://placehold.co/400x400,ecfdb340db6d46e2b737d28f9f94b9b1,Average product,Really liked this product,a93ded11,Neha
+SYN3C67FE1106,Olive Oil (Groceries),Groceries,₹712,₹792,10%,3.6,887,https://placehold.co/400x400,1a158e3bce684b6b85fa3996047e80e9,Good quality,Really liked this product,e0dd544d,Neha
+SYN3C67FE1106,Olive Oil (Groceries),Groceries,₹712,₹792,10%,3.6,887,https://placehold.co/400x400,c0205caae418492b80b6ef6fbb3f9648,Good quality,Really liked this product,a3638a4c,Karan
+SYN12F150171A,Olive Oil (Groceries),Groceries,₹1301,₹1859,30%,3.9,1662,https://placehold.co/400x400,3b9e07f08276401fad9c3261a11d87e4,Worth the money,Could be better but okay,008362a7,Karan
+SYN12F150171A,Olive Oil (Groceries),Groceries,₹1301,₹1859,30%,3.9,1662,https://placehold.co/400x400,7ea6c5cbad3a450ba2c5224428bc6328,Good quality,Quality is decent for the price,c0df98ad,Amit
+SYN0C7BE471ED,Basmati Rice (Groceries),Groceries,₹627,₹784,20%,4.7,841,https://placehold.co/400x400,5e29c0126676414fa45cd86b38fa2483,Worth the money,Quality is decent for the price,b240ccaa,Amit
+SYN0C7BE471ED,Basmati Rice (Groceries),Groceries,₹627,₹784,20%,4.7,841,https://placehold.co/400x400,fe9298f9bebc4508b74de122d61f9200,Average product,Quality is decent for the price,31853d73,Sahil
+SYN5B105DAB6E,Basmati Rice (Groceries),Groceries,₹1250,₹2084,40%,4.1,1121,https://placehold.co/400x400,1c679a7b7b184b7f96f9b5d968464c2d,Average product,Quality is decent for the price,6122d246,Amit
+SYN46D2D29A8F,Olive Oil (Groceries),Groceries,₹1096,₹1218,10%,3.9,1724,https://placehold.co/400x400,ca7881a54b174c85926a0f6b9e57b9b3,Average product,Quality is decent for the price,342d62e1,Riya
+SYN6A1DBB65D4,Basmati Rice (Groceries),Groceries,₹353,₹589,40%,3.8,1437,https://placehold.co/400x400,ad225c93ebf94928b5910ec6b6809839,Worth the money,Quality is decent for the price,ab564cd8,Sahil
+SYN6A1DBB65D4,Basmati Rice (Groceries),Groceries,₹353,₹589,40%,3.8,1437,https://placehold.co/400x400,44411bc7083e454f9857269ab3c7e3e0,Worth the money,Quality is decent for the price,bf05b200,Neha
+SYN5807391EFA,Olive Oil (Groceries),Groceries,₹2227,₹3713,40%,4.0,373,https://placehold.co/400x400,0451654d43c04a959e0080cb99d49262,Good quality,Really liked this product,dfb9b485,Karan
+SYN5807391EFA,Olive Oil (Groceries),Groceries,₹2227,₹3713,40%,4.0,373,https://placehold.co/400x400,c68e9ca798d244198d6ede7826a832af,Worth the money,Really liked this product,2be17f53,Amit
+SYN5807391EFA,Olive Oil (Groceries),Groceries,₹2227,₹3713,40%,4.0,373,https://placehold.co/400x400,79799f34033143398b0349a288c2321e,Good quality,Really liked this product,27de48cd,Amit
+SYN4F909B5EF5,Self Help Book (Books),Books,₹904,₹1131,20%,3.7,1221,https://placehold.co/400x400,71b5bebf5f4b4ac9b21fff5b214e5494,Good quality,Could be better but okay,d283c354,Karan
+SYN4F909B5EF5,Self Help Book (Books),Books,₹904,₹1131,20%,3.7,1221,https://placehold.co/400x400,58dac8a4c112407dae86d22af95a1254,Average product,Could be better but okay,4214ceff,Amit
+SYN87359DBBB7,Programming Guide (Books),Books,₹3140,₹3489,10%,3.6,617,https://placehold.co/400x400,a01049c367684178bec50a811ef1a549,Worth the money,Could be better but okay,cfb5ff27,Riya
+SYN87359DBBB7,Programming Guide (Books),Books,₹3140,₹3489,10%,3.6,617,https://placehold.co/400x400,c020611ac67c40a9946f3a1229f6e647,Average product,Could be better but okay,1628f601,Amit
+SYN87359DBBB7,Programming Guide (Books),Books,₹3140,₹3489,10%,3.6,617,https://placehold.co/400x400,fd91c908a2174659b158f6d43da1d25c,Average product,Could be better but okay,ef994106,Riya
+SYNE50D1832A4,Self Help Book (Books),Books,₹3153,₹4505,30%,4.2,720,https://placehold.co/400x400,de17a266ef9f461886deed9ca94e0564,Average product,Really liked this product,02a2ccc4,Neha
+SYNE50D1832A4,Self Help Book (Books),Books,₹3153,₹4505,30%,4.2,720,https://placehold.co/400x400,238eaf37a42c43cbbaa3b255316a3390,Average product,Could be better but okay,81bfce4c,Karan
+SYN7DAD44796B,Novel (Books),Books,₹1795,₹1795,0%,3.9,389,https://placehold.co/400x400,2315bab810434f838714c6a73545d764,Good quality,Could be better but okay,683c5ab0,Riya
+SYN7DAD44796B,Novel (Books),Books,₹1795,₹1795,0%,3.9,389,https://placehold.co/400x400,b8157b344a6a490eb33b266889e1a79a,Average product,Could be better but okay,be416014,Karan
+SYN083DAA26FD,Programming Guide (Books),Books,₹2306,₹2883,20%,4.0,1348,https://placehold.co/400x400,103f9faaebd74086a5be1b4ccc2db977,Worth the money,Really liked this product,bf83f52f,Sahil
+SYN083DAA26FD,Programming Guide (Books),Books,₹2306,₹2883,20%,4.0,1348,https://placehold.co/400x400,f69aa0cdb22540e0b0d52c11edfd6c91,Worth the money,Quality is decent for the price,e1d30513,Neha
+SYN083DAA26FD,Programming Guide (Books),Books,₹2306,₹2883,20%,4.0,1348,https://placehold.co/400x400,6e51bfca8232479a9118ac90bb4dc059,Good quality,Could be better but okay,00fa75b1,Neha
+SYNAC4332171D,Programming Guide (Books),Books,₹3286,₹4695,30%,4.6,142,https://placehold.co/400x400,b4547650a90647878f32208a921d3702,Good quality,Really liked this product,abc6178d,Neha
+SYNAC4332171D,Programming Guide (Books),Books,₹3286,₹4695,30%,4.6,142,https://placehold.co/400x400,2985820ba76d4d6e8ab061a1dbf4ceeb,Good quality,Really liked this product,693f21ca,Karan
+SYNAC4332171D,Programming Guide (Books),Books,₹3286,₹4695,30%,4.6,142,https://placehold.co/400x400,42e557cbf8cc45248957470fa87faa32,Average product,Really liked this product,b30b691e,Neha
+SYN00D42A919B,Novel (Books),Books,₹3062,₹3828,20%,3.7,611,https://placehold.co/400x400,28f4ebc58de442a2b5eb5b62ba673d7f,Average product,Quality is decent for the price,0976e996,Amit
+SYNA02E5655BA,Self Help Book (Books),Books,₹787,₹1313,40%,3.9,136,https://placehold.co/400x400,c3ff3c6683f24749bac9a833386e3c99,Worth the money,Could be better but okay,f414adfe,Sahil
+SYNA02E5655BA,Self Help Book (Books),Books,₹787,₹1313,40%,3.9,136,https://placehold.co/400x400,bc4f6cea9a5646c88b70bd5d8c263d3c,Good quality,Could be better but okay,c6002677,Amit
+SYN7E5C78B4C0,Self Help Book (Books),Books,₹908,₹1136,20%,4.4,54,https://placehold.co/400x400,9b236ee3df2c40ffa3bf837533338a4f,Average product,Could be better but okay,e36f2a9d,Sahil
+SYN7E5C78B4C0,Self Help Book (Books),Books,₹908,₹1136,20%,4.4,54,https://placehold.co/400x400,fc035f0bc19d42f5a7445612ee4905f4,Worth the money,Could be better but okay,6f995aa7,Riya
+SYN7E5C78B4C0,Self Help Book (Books),Books,₹908,₹1136,20%,4.4,54,https://placehold.co/400x400,0e5dd17c70354e86b65dfd133bf38f77,Average product,Quality is decent for the price,b65a420b,Riya
+SYN1BA46C0B7D,Self Help Book (Books),Books,₹758,₹1083,30%,4.1,1581,https://placehold.co/400x400,d3f6f07fc3164f2a9e0bfaa08cba0ed1,Good quality,Really liked this product,503d674c,Neha
+SYN1BA46C0B7D,Self Help Book (Books),Books,₹758,₹1083,30%,4.1,1581,https://placehold.co/400x400,412f391b212e4e56bf2185ace1bc8e08,Average product,Could be better but okay,d1798dee,Riya
+SYNDF118BA1CA,Programming Guide (Books),Books,₹2761,₹4602,40%,3.7,852,https://placehold.co/400x400,6b5d3fabdb6d4e31bd96783ad100deca,Worth the money,Quality is decent for the price,a00767bb,Sahil
+SYNACECA87D52,Novel (Books),Books,₹651,₹1086,40%,3.5,784,https://placehold.co/400x400,d25d8587845a4ad3bb8a4b180c8c1f20,Worth the money,Really liked this product,43858662,Amit
+SYNE4DD2AA5BA,Self Help Book (Books),Books,₹4394,₹4394,0%,4.5,942,https://placehold.co/400x400,928b1b0fe3314980b4a1f0df981a8a22,Worth the money,Really liked this product,fe399cdd,Sahil
+SYNE4DD2AA5BA,Self Help Book (Books),Books,₹4394,₹4394,0%,4.5,942,https://placehold.co/400x400,7bcd3ea255d6499db46342eee2a97224,Worth the money,Really liked this product,6393eb0f,Amit
+SYNE4DD2AA5BA,Self Help Book (Books),Books,₹4394,₹4394,0%,4.5,942,https://placehold.co/400x400,7e688a685f62477eae206a05707c8717,Average product,Really liked this product,e60f0cd3,Neha
+SYNE282AE39CF,Novel (Books),Books,₹3217,₹3217,0%,4.2,684,https://placehold.co/400x400,0c22eb0753fe4f2bb9e808ec0204c425,Worth the money,Really liked this product,63962f58,Karan
+SYNB0BC85EAF3,Programming Guide (Books),Books,₹815,₹815,0%,4.5,1980,https://placehold.co/400x400,ffa8e0fef2464e32b4125e3dead53061,Worth the money,Really liked this product,4b1d4d1a,Riya
+SYNB0BC85EAF3,Programming Guide (Books),Books,₹815,₹815,0%,4.5,1980,https://placehold.co/400x400,a915c663e9bb4a9385a76059e96d1d5f,Good quality,Quality is decent for the price,e8c83f4e,Riya
+SYNB0BC85EAF3,Programming Guide (Books),Books,₹815,₹815,0%,4.5,1980,https://placehold.co/400x400,04fe4818ef214551b3c69344c16926a1,Good quality,Quality is decent for the price,52f3ae6a,Sahil
+SYN774A8BD85B,Programming Guide (Books),Books,₹930,₹930,0%,3.7,1263,https://placehold.co/400x400,31d83ddf38104fd7829b3a8e5287b63b,Average product,Quality is decent for the price,3695008d,Riya
+SYN774A8BD85B,Programming Guide (Books),Books,₹930,₹930,0%,3.7,1263,https://placehold.co/400x400,10775de34c8d4cc3908754e79c725aac,Good quality,Quality is decent for the price,d5ec59a6,Amit
+SYN774A8BD85B,Programming Guide (Books),Books,₹930,₹930,0%,3.7,1263,https://placehold.co/400x400,87099d6f071d4318b547d2692b0f663e,Average product,Really liked this product,e6d5da99,Amit
+SYN7A1499E096,Novel (Books),Books,₹1094,₹1216,10%,3.5,1171,https://placehold.co/400x400,a797b8a99d014da89e565f7b42277695,Worth the money,Really liked this product,e91cbb60,Karan
+SYN7A1499E096,Novel (Books),Books,₹1094,₹1216,10%,3.5,1171,https://placehold.co/400x400,2102676522ba4b2e8c06a57604ba3791,Good quality,Quality is decent for the price,a0316ca0,Sahil
+SYN7A1499E096,Novel (Books),Books,₹1094,₹1216,10%,3.5,1171,https://placehold.co/400x400,82a3b463fade4ed5b1b56314ce679ef7,Worth the money,Quality is decent for the price,f4e936e8,Sahil
+SYNEB02F1F650,Programming Guide (Books),Books,₹3939,₹3939,0%,4.5,1567,https://placehold.co/400x400,7e2e406fdc154740adfed92c60e464c5,Average product,Really liked this product,8f2a8f57,Neha
+SYNEB02F1F650,Programming Guide (Books),Books,₹3939,₹3939,0%,4.5,1567,https://placehold.co/400x400,78fb19dac9e948758f769a325cb7ef1a,Average product,Quality is decent for the price,7109a89a,Riya
+SYNEB02F1F650,Programming Guide (Books),Books,₹3939,₹3939,0%,4.5,1567,https://placehold.co/400x400,baa94404f40b4e91b42c485a7eab3505,Worth the money,Could be better but okay,bf6f4d2d,Amit
+SYN002CCBC354,Self Help Book (Books),Books,₹2345,₹2345,0%,4.5,1830,https://placehold.co/400x400,e94c5b460aaa4df3a83a7e23310fedb3,Good quality,Really liked this product,96390a40,Riya
+SYN002CCBC354,Self Help Book (Books),Books,₹2345,₹2345,0%,4.5,1830,https://placehold.co/400x400,1bb2f368d0494b69a28c54fb8581d46d,Worth the money,Could be better but okay,8e3a5f44,Neha
+SYN002CCBC354,Self Help Book (Books),Books,₹2345,₹2345,0%,4.5,1830,https://placehold.co/400x400,5702e68c593d4f54982bf7ecedf3a305,Good quality,Quality is decent for the price,390aea01,Neha
+SYNB1DD1EA63C,Self Help Book (Books),Books,₹2487,₹2487,0%,4.4,157,https://placehold.co/400x400,1a21b7abd8b7470493291c999f3a2c6e,Worth the money,Really liked this product,6e2a9197,Neha
+SYN2AFFEC21BB,Programming Guide (Books),Books,₹2049,₹2049,0%,3.6,1146,https://placehold.co/400x400,d3888deda96e4018915a2bcf98791b4a,Worth the money,Could be better but okay,ec18f2b4,Sahil
+SYN2AFFEC21BB,Programming Guide (Books),Books,₹2049,₹2049,0%,3.6,1146,https://placehold.co/400x400,734879dc3ed94a23af1e0cae481fcfbc,Good quality,Really liked this product,cc3f294d,Riya
+SYN2AFFEC21BB,Programming Guide (Books),Books,₹2049,₹2049,0%,3.6,1146,https://placehold.co/400x400,852bb82bf57c45bdb3a839845c60a9d3,Worth the money,Quality is decent for the price,592db5b3,Neha
+SYN1C1A3D597E,Self Help Book (Books),Books,₹2415,₹2415,0%,4.2,42,https://placehold.co/400x400,64d1e4044fe345e5a3a54da5a4135604,Good quality,Quality is decent for the price,7c1bc1b8,Amit
+SYNCDAD2AF6A6,Novel (Books),Books,₹2358,₹3369,30%,3.8,211,https://placehold.co/400x400,b26a2ede578142d9935142a0b9ab71a0,Good quality,Really liked this product,bdbf86c3,Amit
+SYNCDAD2AF6A6,Novel (Books),Books,₹2358,₹3369,30%,3.8,211,https://placehold.co/400x400,7c73fd513a67470db32ae13a1ad6905d,Good quality,Quality is decent for the price,3cb122ab,Neha
+SYN4EF2764622,Self Help Book (Books),Books,₹1874,₹2343,20%,4.3,1554,https://placehold.co/400x400,354332746e414949a946ac82b9cc27b5,Good quality,Really liked this product,116da53d,Amit
+SYN4EF2764622,Self Help Book (Books),Books,₹1874,₹2343,20%,4.3,1554,https://placehold.co/400x400,ad3184f01fdc4952852909dd5a88e9cc,Good quality,Quality is decent for the price,50bc6867,Neha
+SYN4EF2764622,Self Help Book (Books),Books,₹1874,₹2343,20%,4.3,1554,https://placehold.co/400x400,9101e29d4d1d43b4b70592ba5e4656e7,Average product,Could be better but okay,9b8162fd,Riya
+SYN6AC188A25C,Self Help Book (Books),Books,₹2679,₹4466,40%,4.0,34,https://placehold.co/400x400,66b7129925e94f0abc837af11587b58d,Good quality,Quality is decent for the price,d12a53ef,Amit
+SYN6AC188A25C,Self Help Book (Books),Books,₹2679,₹4466,40%,4.0,34,https://placehold.co/400x400,8939e0c5c36c4dd0bedc935f35bdc367,Average product,Really liked this product,2f926024,Riya
+SYN6AC188A25C,Self Help Book (Books),Books,₹2679,₹4466,40%,4.0,34,https://placehold.co/400x400,d64ae747b4fb4fe09d5ead537dd48b41,Average product,Really liked this product,c7b76dcc,Amit
+SYNBDB0187FB4,Novel (Books),Books,₹3231,₹4617,30%,3.8,1431,https://placehold.co/400x400,0e80a19985324233bf72363a7f397e0d,Good quality,Really liked this product,3118211e,Karan
+SYN28A4CE2FFE,Self Help Book (Books),Books,₹2225,₹2473,10%,4.3,1431,https://placehold.co/400x400,97807ebd61814cd18d4afcaa85181653,Good quality,Quality is decent for the price,0d36f58c,Neha
+SYN28A4CE2FFE,Self Help Book (Books),Books,₹2225,₹2473,10%,4.3,1431,https://placehold.co/400x400,356b5e9333694bb6bdc607e990e136d8,Worth the money,Could be better but okay,7f91ab5f,Neha
+SYN28A4CE2FFE,Self Help Book (Books),Books,₹2225,₹2473,10%,4.3,1431,https://placehold.co/400x400,3fc455747a72413aa2b024d95e5cfe4f,Good quality,Quality is decent for the price,185642d4,Amit
+SYNF802837C54,Programming Guide (Books),Books,₹2401,₹2401,0%,3.6,797,https://placehold.co/400x400,1d7b02fa994248b89640578da94fae90,Good quality,Could be better but okay,812edf6d,Sahil
+SYN7A4D200082,Novel (Books),Books,₹2202,₹2753,20%,4.5,329,https://placehold.co/400x400,e8c79f5bf4ff428eae5a2aa447f3b002,Good quality,Really liked this product,b34eb3e0,Neha
+SYN516CDAB103,Novel (Books),Books,₹1293,₹2155,40%,3.7,325,https://placehold.co/400x400,dd37b484790a4f9aa9420094cd96fc9a,Average product,Quality is decent for the price,e1a87fba,Sahil
+SYN516CDAB103,Novel (Books),Books,₹1293,₹2155,40%,3.7,325,https://placehold.co/400x400,8d936ed00e8e439b8c983278b32d369f,Average product,Quality is decent for the price,43bcfe91,Karan
+SYN5352FC228C,Novel (Books),Books,₹2734,₹3906,30%,4.8,1100,https://placehold.co/400x400,78f2704c64c44258b9e27fd29ddb7561,Good quality,Really liked this product,8bfc2f00,Amit
+SYN8B3E3161F1,Self Help Book (Books),Books,₹1694,₹2118,20%,4.6,1324,https://placehold.co/400x400,bb54689f1cf94495901d95f6d0034d01,Worth the money,Could be better but okay,344afa0d,Neha
+SYN8B3E3161F1,Self Help Book (Books),Books,₹1694,₹2118,20%,4.6,1324,https://placehold.co/400x400,1c45390ab176421eb2565b56be077292,Average product,Quality is decent for the price,5582eb07,Amit
+SYN447CDC69E1,Novel (Books),Books,₹2173,₹2173,0%,4.1,1326,https://placehold.co/400x400,b95ab732fa3845da955a7797b271f7df,Average product,Really liked this product,923a4f92,Amit
+SYNFB80094933,Novel (Books),Books,₹4058,₹4058,0%,4.7,697,https://placehold.co/400x400,9e276bd8bc9d4ec299aff75ffe2b071a,Worth the money,Really liked this product,0551f2b3,Amit
+SYN815278922F,Self Help Book (Books),Books,₹1156,₹1652,30%,4.6,1167,https://placehold.co/400x400,b8913a7e3658482ba45f5253ebee3a94,Worth the money,Could be better but okay,581693c0,Karan
+SYN815278922F,Self Help Book (Books),Books,₹1156,₹1652,30%,4.6,1167,https://placehold.co/400x400,ba68fd65bd5a4a92bb9d2e8cd5fdccf2,Average product,Really liked this product,bd150560,Karan
+SYN5FCF20BA66,Self Help Book (Books),Books,₹3739,₹4674,20%,4.0,409,https://placehold.co/400x400,a5e1525fef1c4203abfe3b701511c5cc,Good quality,Could be better but okay,2df519b1,Sahil
+SYN69F0851030,Novel (Books),Books,₹2977,₹2977,0%,4.3,1585,https://placehold.co/400x400,73ba24685e374106a6dae39de423e164,Good quality,Quality is decent for the price,ad68413d,Amit
+SYN69F0851030,Novel (Books),Books,₹2977,₹2977,0%,4.3,1585,https://placehold.co/400x400,542a963fc05c4364a84a80a5cfd57a7e,Good quality,Could be better but okay,2e246f95,Riya
+SYN69F0851030,Novel (Books),Books,₹2977,₹2977,0%,4.3,1585,https://placehold.co/400x400,fad9d04249b14f4abd9211261cf4c057,Worth the money,Could be better but okay,3c2b6b42,Sahil
+SYNB852BA3EE1,Self Help Book (Books),Books,₹1845,₹2637,30%,3.8,191,https://placehold.co/400x400,3596e39ff0e941e388c274542385d03f,Worth the money,Could be better but okay,81d919a6,Neha
+SYNB852BA3EE1,Self Help Book (Books),Books,₹1845,₹2637,30%,3.8,191,https://placehold.co/400x400,b776e3c5c3ca4212ab547d8eb4551356,Good quality,Really liked this product,5a78084a,Riya
+SYNB852BA3EE1,Self Help Book (Books),Books,₹1845,₹2637,30%,3.8,191,https://placehold.co/400x400,08fdece699954723afb5d273d0e804da,Average product,Quality is decent for the price,020b1eaf,Sahil
+SYNE7B2D5B821,Self Help Book (Books),Books,₹3070,₹3412,10%,4.8,1734,https://placehold.co/400x400,59f141b6f6714739ba020446265d010e,Worth the money,Quality is decent for the price,61c13bd0,Riya
+SYNE7B2D5B821,Self Help Book (Books),Books,₹3070,₹3412,10%,4.8,1734,https://placehold.co/400x400,9fecf70038224399bfb19b03398d035d,Worth the money,Could be better but okay,b29c8a0d,Sahil
+SYN1F2FF4AFBF,Novel (Books),Books,₹872,₹969,10%,4.2,758,https://placehold.co/400x400,f72e44c48c984609ab5ffdc3fc1d7d72,Worth the money,Could be better but okay,b926bb77,Neha
+SYN1F2FF4AFBF,Novel (Books),Books,₹872,₹969,10%,4.2,758,https://placehold.co/400x400,b72a81526f1245a4bac6efe2caf06754,Average product,Could be better but okay,467be846,Sahil
+SYN1F2FF4AFBF,Novel (Books),Books,₹872,₹969,10%,4.2,758,https://placehold.co/400x400,e3d2a27bf9b74a4380c2d89b3384b1f6,Worth the money,Quality is decent for the price,ac54840f,Karan
+SYNF06B14526D,Dumbbells (Sports),Sports,₹1541,₹2202,30%,4.5,1796,https://placehold.co/400x400,dd4ae4493606416db1a25b1428674cb5,Average product,Could be better but okay,6b2a9cad,Amit
+SYNF06B14526D,Dumbbells (Sports),Sports,₹1541,₹2202,30%,4.5,1796,https://placehold.co/400x400,d4890d0100ef4c0587d28726ff8d4823,Average product,Quality is decent for the price,3143804e,Karan
+SYN60D5637A88,Dumbbells (Sports),Sports,₹2951,₹4216,30%,4.4,215,https://placehold.co/400x400,5881a7ea421a4ef090d53af0c4549a4e,Worth the money,Could be better but okay,dfd9fc23,Sahil
+SYN60D5637A88,Dumbbells (Sports),Sports,₹2951,₹4216,30%,4.4,215,https://placehold.co/400x400,8dff54c31b65424ca2148ce34a5d43ac,Worth the money,Could be better but okay,bc52b68d,Sahil
+SYN60D5637A88,Dumbbells (Sports),Sports,₹2951,₹4216,30%,4.4,215,https://placehold.co/400x400,40b63377eaf140eeaaf0af2380529ab1,Good quality,Quality is decent for the price,afc5f7a4,Riya
+SYN059C8A92F9,Cricket Bat (Sports),Sports,₹423,₹529,20%,4.3,457,https://placehold.co/400x400,5bbfbe2d6ccf45c6b3d05899869eee35,Average product,Could be better but okay,f2673ac4,Sahil
+SYN059C8A92F9,Cricket Bat (Sports),Sports,₹423,₹529,20%,4.3,457,https://placehold.co/400x400,697e97449e96453b8be917dd10f5a985,Good quality,Could be better but okay,69bcce6e,Amit
+SYN059C8A92F9,Cricket Bat (Sports),Sports,₹423,₹529,20%,4.3,457,https://placehold.co/400x400,e9fb7f26c99846cda1e519f651f026a6,Average product,Really liked this product,4a923836,Sahil
+SYND2DCE18A0F,Dumbbells (Sports),Sports,₹3787,₹4208,10%,4.3,1351,https://placehold.co/400x400,98004377e1f1477099fea57307023ccf,Good quality,Really liked this product,07f8914c,Amit
+SYND2DCE18A0F,Dumbbells (Sports),Sports,₹3787,₹4208,10%,4.3,1351,https://placehold.co/400x400,f4c26ba640f34fffaf291cb1d5c44855,Worth the money,Really liked this product,ec32f112,Amit
+SYN563FBC34EF,Cricket Bat (Sports),Sports,₹1938,₹2769,30%,4.2,1442,https://placehold.co/400x400,a4497e1add4c439199359bd5910efe80,Good quality,Quality is decent for the price,f83b882a,Riya
+SYNA73EC0CD43,Dumbbells (Sports),Sports,₹3532,₹4416,20%,4.3,1529,https://placehold.co/400x400,df17877b2de34c8e8a850baa9613848c,Worth the money,Quality is decent for the price,5d9f462f,Amit
+SYNFDBCDDD25D,Dumbbells (Sports),Sports,₹1074,₹1343,20%,4.6,740,https://placehold.co/400x400,7a3883ed68bf400088e1f7281a8b688b,Average product,Could be better but okay,286bee1a,Riya
+SYNFDBCDDD25D,Dumbbells (Sports),Sports,₹1074,₹1343,20%,4.6,740,https://placehold.co/400x400,f42836cb09214733b30a4986d2906b2f,Worth the money,Quality is decent for the price,ae8d7b8d,Karan
+SYNFDBCDDD25D,Dumbbells (Sports),Sports,₹1074,₹1343,20%,4.6,740,https://placehold.co/400x400,524b80bef1dd48baaf005761b3952eeb,Good quality,Could be better but okay,97ae0062,Sahil
+SYNF9E128C9DE,Dumbbells (Sports),Sports,₹3696,₹4621,20%,4.0,1503,https://placehold.co/400x400,3c6acee7c22f4749970b5114783cdd37,Worth the money,Quality is decent for the price,7b31c6f6,Sahil
+SYNF9E128C9DE,Dumbbells (Sports),Sports,₹3696,₹4621,20%,4.0,1503,https://placehold.co/400x400,8ae18ea904ac4dd4b928fff4f78e7f7c,Average product,Could be better but okay,7c98ee46,Amit
+SYNF9E128C9DE,Dumbbells (Sports),Sports,₹3696,₹4621,20%,4.0,1503,https://placehold.co/400x400,e6bc477d2cbf4681ab290776df8da406,Good quality,Really liked this product,6b50f351,Karan
+SYN0C9193FB8C,Dumbbells (Sports),Sports,₹1800,₹2001,10%,4.7,249,https://placehold.co/400x400,cfec84625ed94ab18b2787c84cb12372,Good quality,Really liked this product,58281c31,Sahil
+SYN0C9193FB8C,Dumbbells (Sports),Sports,₹1800,₹2001,10%,4.7,249,https://placehold.co/400x400,8411494605bc4f98ab95e5694b75667a,Average product,Really liked this product,fd950dcf,Amit
+SYNDFC5B96BC7,Cricket Bat (Sports),Sports,₹2657,₹2657,0%,4.5,274,https://placehold.co/400x400,327b57238ae64b0d8a05e2db5526aa58,Worth the money,Really liked this product,06928375,Karan
+SYNDFC5B96BC7,Cricket Bat (Sports),Sports,₹2657,₹2657,0%,4.5,274,https://placehold.co/400x400,19973f1191614bc197b4301451c74bea,Average product,Quality is decent for the price,bf400306,Sahil
+SYN9391663574,Yoga Mat (Sports),Sports,₹1800,₹3001,40%,4.5,607,https://placehold.co/400x400,91ad619e67f247dbb1ac6cb7c20ce66a,Worth the money,Could be better but okay,da2cd5b2,Riya
+SYN9391663574,Yoga Mat (Sports),Sports,₹1800,₹3001,40%,4.5,607,https://placehold.co/400x400,b68d9727b19f454585c15ec7a08882bc,Average product,Could be better but okay,a299ba80,Riya
+SYN14D38CF4CC,Dumbbells (Sports),Sports,₹1409,₹1409,0%,3.6,1182,https://placehold.co/400x400,53d546fac60644a69b3bcad21ef159ec,Worth the money,Quality is decent for the price,0f536aee,Karan
+SYN14D38CF4CC,Dumbbells (Sports),Sports,₹1409,₹1409,0%,3.6,1182,https://placehold.co/400x400,ce5cea57126a4ec896e21b2cf0d1602e,Good quality,Could be better but okay,115742ce,Neha
+SYNEA948CEF7E,Dumbbells (Sports),Sports,₹2405,₹3436,30%,4.0,1971,https://placehold.co/400x400,7fda3cf2565143fa829c036207717ccb,Good quality,Could be better but okay,31eefb2f,Amit
+SYNEA948CEF7E,Dumbbells (Sports),Sports,₹2405,₹3436,30%,4.0,1971,https://placehold.co/400x400,c4242da6e66843899f56df151bb17205,Average product,Quality is decent for the price,14b8a1aa,Amit
+SYNC38514916B,Cricket Bat (Sports),Sports,₹4111,₹4111,0%,4.7,1104,https://placehold.co/400x400,eb1cf8dfcad24325b5fe9be213be1054,Average product,Quality is decent for the price,2c80d86c,Neha
+SYNC38514916B,Cricket Bat (Sports),Sports,₹4111,₹4111,0%,4.7,1104,https://placehold.co/400x400,f485b0a4ca444a9f949016539bf59348,Good quality,Could be better but okay,60970d54,Riya
+SYNC38514916B,Cricket Bat (Sports),Sports,₹4111,₹4111,0%,4.7,1104,https://placehold.co/400x400,57bf580c3371408bad139970c1d16366,Average product,Really liked this product,d2027c06,Karan
+SYNB324694570,Yoga Mat (Sports),Sports,₹1966,₹1966,0%,3.7,1316,https://placehold.co/400x400,998604ec22b64e4fb266a359aa04bd9d,Worth the money,Quality is decent for the price,9562993b,Amit
+SYN4C6EDE7318,Yoga Mat (Sports),Sports,₹1872,₹2081,10%,4.3,1940,https://placehold.co/400x400,d534fcc9465f4d48bc75a8412300d2fa,Good quality,Quality is decent for the price,6cdec245,Sahil
+SYN4C6EDE7318,Yoga Mat (Sports),Sports,₹1872,₹2081,10%,4.3,1940,https://placehold.co/400x400,5df08cee8e1847c98fb4e1c2fbbbf1c7,Good quality,Could be better but okay,9993b648,Neha
+SYN4C6EDE7318,Yoga Mat (Sports),Sports,₹1872,₹2081,10%,4.3,1940,https://placehold.co/400x400,5263e90ae85844d9a0aa178aaf11a701,Average product,Could be better but okay,fd8ac7e6,Sahil
+SYNBB8A9FFBBE,Yoga Mat (Sports),Sports,₹966,₹1610,40%,4.0,1648,https://placehold.co/400x400,dafadd69c2904477aa5ecd4a5305fe36,Worth the money,Quality is decent for the price,ea83cd99,Sahil
+SYN51B340585E,Cricket Bat (Sports),Sports,₹632,₹904,30%,4.0,722,https://placehold.co/400x400,4c5ceb9fdb324b609618f6a255e8dbe8,Average product,Could be better but okay,2073f9ab,Sahil
+SYN7DF577D97C,Dumbbells (Sports),Sports,₹1956,₹2446,20%,3.9,1765,https://placehold.co/400x400,ee60361545a044f1aa8cb7d209013fc7,Good quality,Could be better but okay,518cb347,Neha
+SYN7DF577D97C,Dumbbells (Sports),Sports,₹1956,₹2446,20%,3.9,1765,https://placehold.co/400x400,5aa4322a034643499a867cf42c57a5ab,Worth the money,Could be better but okay,eca9bb1a,Karan
+SYNE98EA7ACE7,Cricket Bat (Sports),Sports,₹1964,₹2183,10%,4.0,587,https://placehold.co/400x400,3f2209e064ab4e8fbe34bc3be5ac4336,Good quality,Could be better but okay,33b64db6,Neha
+SYN7424E51D48,Yoga Mat (Sports),Sports,₹1668,₹1668,0%,4.7,1007,https://placehold.co/400x400,c8983fff1cb245d1b0e056d770c09f88,Average product,Quality is decent for the price,16b9ed3d,Riya
+SYN7424E51D48,Yoga Mat (Sports),Sports,₹1668,₹1668,0%,4.7,1007,https://placehold.co/400x400,869ee599343b464bba5e42f98c79af77,Good quality,Could be better but okay,cff58bda,Neha
+SYN7424E51D48,Yoga Mat (Sports),Sports,₹1668,₹1668,0%,4.7,1007,https://placehold.co/400x400,8f993a2dc91e4130b26c43d3a18ace6a,Worth the money,Really liked this product,390adab0,Amit
+SYN0561B06057,Yoga Mat (Sports),Sports,₹2049,₹2562,20%,4.0,1311,https://placehold.co/400x400,9d41c168eb3c4664a54fcf2ed06f2529,Worth the money,Could be better but okay,7815b11f,Karan
+SYN2C53995F50,Cricket Bat (Sports),Sports,₹827,₹919,10%,4.6,1003,https://placehold.co/400x400,7675a9088d6d44b39930fd759b77696a,Average product,Really liked this product,6af4fae8,Sahil
+SYN2C53995F50,Cricket Bat (Sports),Sports,₹827,₹919,10%,4.6,1003,https://placehold.co/400x400,e267eb4d116548f8a1a6814476b273d9,Good quality,Quality is decent for the price,b8a83282,Riya
+SYND7D52A417B,Cricket Bat (Sports),Sports,₹3808,₹4760,20%,4.7,521,https://placehold.co/400x400,52d9c01091e44846b8665381a57bfa30,Good quality,Really liked this product,67202ae7,Riya
+SYND7D52A417B,Cricket Bat (Sports),Sports,₹3808,₹4760,20%,4.7,521,https://placehold.co/400x400,5a961bd3b75b499ea50c7cb059f782d2,Worth the money,Quality is decent for the price,7cdfa8eb,Riya
+SYN5DA430559F,Yoga Mat (Sports),Sports,₹384,₹549,30%,4.5,1897,https://placehold.co/400x400,0d77c421175e49589a81e202dc8577d9,Worth the money,Really liked this product,eeb935d1,Sahil
+SYN57D412E15D,Dumbbells (Sports),Sports,₹1096,₹1218,10%,3.9,1253,https://placehold.co/400x400,94e0f6efa1324461bdd3687e6e1d1872,Good quality,Could be better but okay,8b3fdbc3,Amit
+SYN57D412E15D,Dumbbells (Sports),Sports,₹1096,₹1218,10%,3.9,1253,https://placehold.co/400x400,475f39b0eb2240a2b46ce2b6091ebea2,Worth the money,Could be better but okay,8b0050c7,Neha
+SYN57D412E15D,Dumbbells (Sports),Sports,₹1096,₹1218,10%,3.9,1253,https://placehold.co/400x400,5a6d4cc53b05428f9f27f5da29a4af02,Average product,Could be better but okay,e2530caf,Amit
+SYN372A3ADED6,Cricket Bat (Sports),Sports,₹3937,₹3937,0%,4.1,597,https://placehold.co/400x400,e49c639d74144369a6bc5b4fe724ef92,Good quality,Really liked this product,8e6c9d88,Riya
+SYNC455C28D99,Dumbbells (Sports),Sports,₹508,₹508,0%,4.4,1518,https://placehold.co/400x400,75862ae7db114d7ba3d10f6915789228,Good quality,Quality is decent for the price,b52366c2,Amit
+SYN577CAD7FA1,Yoga Mat (Sports),Sports,₹2419,₹3456,30%,4.8,575,https://placehold.co/400x400,8a2ca28456ba4d5b9fc8269b5273a932,Average product,Could be better but okay,5b3d2be1,Riya
+SYN577CAD7FA1,Yoga Mat (Sports),Sports,₹2419,₹3456,30%,4.8,575,https://placehold.co/400x400,bffc1f901c72492bb1fbef1d93246c40,Worth the money,Really liked this product,e9f0793b,Riya
+SYN577CAD7FA1,Yoga Mat (Sports),Sports,₹2419,₹3456,30%,4.8,575,https://placehold.co/400x400,201212219c544d3c831218ab4fdfdc80,Worth the money,Quality is decent for the price,3740cf52,Sahil
+SYNF06C47582D,Dumbbells (Sports),Sports,₹3820,₹4775,20%,4.6,1430,https://placehold.co/400x400,cde373357cd147fc885f7bd05552913b,Worth the money,Really liked this product,0bf1f949,Neha
+SYNACC0CDD6FE,Yoga Mat (Sports),Sports,₹1806,₹2581,30%,4.3,1508,https://placehold.co/400x400,25c5049d32dd497fbd85f1d223742c64,Good quality,Really liked this product,a83d35b9,Amit
+SYNACC0CDD6FE,Yoga Mat (Sports),Sports,₹1806,₹2581,30%,4.3,1508,https://placehold.co/400x400,a5f45e9786c1464aa9b51e13a4a48753,Worth the money,Quality is decent for the price,d65a2bbf,Neha
+SYNACC0CDD6FE,Yoga Mat (Sports),Sports,₹1806,₹2581,30%,4.3,1508,https://placehold.co/400x400,e752cc7b04b14765952af8d34bf27146,Average product,Quality is decent for the price,bf8cc505,Riya
+SYNBF03BDCC76,Yoga Mat (Sports),Sports,₹1366,₹2278,40%,4.4,1959,https://placehold.co/400x400,706a57dfa584459d92153c8d158f1395,Good quality,Quality is decent for the price,fe0dac71,Karan
+SYNBF03BDCC76,Yoga Mat (Sports),Sports,₹1366,₹2278,40%,4.4,1959,https://placehold.co/400x400,bded82f0300044e3b605ba1101857954,Good quality,Really liked this product,3c27f7d9,Karan
+SYNBF03BDCC76,Yoga Mat (Sports),Sports,₹1366,₹2278,40%,4.4,1959,https://placehold.co/400x400,9afb45ac26b540fd80cd7957f3198283,Average product,Quality is decent for the price,5152199a,Karan
+SYN3AB9072D35,Cricket Bat (Sports),Sports,₹2412,₹3016,20%,3.9,316,https://placehold.co/400x400,467c2631b7ac40c4964c147d26173444,Worth the money,Could be better but okay,f52ebdf6,Neha
+SYN3AB9072D35,Cricket Bat (Sports),Sports,₹2412,₹3016,20%,3.9,316,https://placehold.co/400x400,cdf59f9fbbc84747b20d06118626197c,Worth the money,Quality is decent for the price,fb1556f0,Amit
+SYNE67CEB7F68,Yoga Mat (Sports),Sports,₹1715,₹2450,30%,4.1,1538,https://placehold.co/400x400,d7f536550cee46d3ab0a9a32ccd59e13,Worth the money,Could be better but okay,acbe455d,Karan
+SYN1C849FDF18,Cricket Bat (Sports),Sports,₹674,₹843,20%,4.4,236,https://placehold.co/400x400,62cb13f7e6d3472391f426ce0326c543,Worth the money,Could be better but okay,70720021,Neha
+SYN1C849FDF18,Cricket Bat (Sports),Sports,₹674,₹843,20%,4.4,236,https://placehold.co/400x400,87bf927038b1458995a28a620b14d975,Worth the money,Could be better but okay,d280c9b1,Sahil
+SYN8577C90C0F,Cricket Bat (Sports),Sports,₹2941,₹4902,40%,4.7,1137,https://placehold.co/400x400,eca60cff3b4644dfa4f4897f1ff4af36,Worth the money,Really liked this product,a870b5e5,Riya
+SYN8577C90C0F,Cricket Bat (Sports),Sports,₹2941,₹4902,40%,4.7,1137,https://placehold.co/400x400,f3fb15279f7a4b1aaf0307d725b045e7,Average product,Could be better but okay,0cbd47b3,Neha
+SYN8577C90C0F,Cricket Bat (Sports),Sports,₹2941,₹4902,40%,4.7,1137,https://placehold.co/400x400,264b398c74424f789fd7206fe7d6fdd0,Good quality,Quality is decent for the price,ccaaf539,Amit
+SYNF188A05B6E,Dumbbells (Sports),Sports,₹1204,₹2008,40%,4.7,98,https://placehold.co/400x400,3959b42ba0dc4852a4355792adac33de,Average product,Really liked this product,cac5af0c,Riya
+SYNF188A05B6E,Dumbbells (Sports),Sports,₹1204,₹2008,40%,4.7,98,https://placehold.co/400x400,f448e227363d4c8db41f21dba43034c9,Worth the money,Could be better but okay,357fecf7,Neha
+SYNF188A05B6E,Dumbbells (Sports),Sports,₹1204,₹2008,40%,4.7,98,https://placehold.co/400x400,8552c56733e8431bb1908e879873d915,Worth the money,Quality is decent for the price,c70f546d,Amit
+SYN1899EAC175,Dumbbells (Sports),Sports,₹3482,₹4353,20%,4.2,1189,https://placehold.co/400x400,5c1ff7da744f40b88de1832cea8be4b1,Worth the money,Really liked this product,64062066,Karan
+SYN15D26EDB9E,Cricket Bat (Sports),Sports,₹584,₹649,10%,3.6,1945,https://placehold.co/400x400,f2eaa1c71e844c0697a899ceee7cd1d8,Worth the money,Quality is decent for the price,0a21fef4,Amit
+SYN15D26EDB9E,Cricket Bat (Sports),Sports,₹584,₹649,10%,3.6,1945,https://placehold.co/400x400,578d3998e67f46cea187d5b33553b2c4,Average product,Really liked this product,7cb497da,Sahil
+SYN34DFDA86D4,Dumbbells (Sports),Sports,₹846,₹1209,30%,4.3,1741,https://placehold.co/400x400,baa2f5ca6b1744a4ab7f6e764ff4d282,Good quality,Really liked this product,9aceaf07,Karan
+SYNCE56769BE2,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2976,₹4252,30%,4.5,634,https://placehold.co/400x400,14f9166803a04a439ee80fa1f85b7cec,Good quality,Quality is decent for the price,d4f3dda8,Riya
+SYNCE56769BE2,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2976,₹4252,30%,4.5,634,https://placehold.co/400x400,608cfd2b681a416dbc039a08e107ab18,Good quality,Quality is decent for the price,e562aedc,Riya
+SYNCE56769BE2,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2976,₹4252,30%,4.5,634,https://placehold.co/400x400,4854f0f8431c43bc9ca1295c322a251b,Worth the money,Could be better but okay,4b594145,Sahil
+SYN0A53657DF2,Frying Pan (Home & Kitchen),Home & Kitchen,₹4145,₹4606,10%,3.5,457,https://placehold.co/400x400,ff3cd0800e3c444b98323c5118f0536c,Worth the money,Quality is decent for the price,53b38f63,Sahil
+SYN0A53657DF2,Frying Pan (Home & Kitchen),Home & Kitchen,₹4145,₹4606,10%,3.5,457,https://placehold.co/400x400,d8c4fee835aa4246b910aa2d6e9acea9,Average product,Quality is decent for the price,6f46ec76,Karan
+SYN0A53657DF2,Frying Pan (Home & Kitchen),Home & Kitchen,₹4145,₹4606,10%,3.5,457,https://placehold.co/400x400,62a10bc3aad94cf199b1caa89f2de928,Worth the money,Quality is decent for the price,e5a3ef93,Karan
+SYN94DE5C61FD,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹3211,₹4588,30%,4.6,705,https://placehold.co/400x400,e5014fd084554514a60f344b4a918c86,Good quality,Really liked this product,bbc223bd,Riya
+SYN94DE5C61FD,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹3211,₹4588,30%,4.6,705,https://placehold.co/400x400,65a95b40f2ed445faf647c4e7ea29fe9,Good quality,Really liked this product,16d3ca4c,Riya
+SYN94DE5C61FD,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹3211,₹4588,30%,4.6,705,https://placehold.co/400x400,cc841955ecc742df8ad273aef4066c1f,Good quality,Really liked this product,2a38c2bb,Neha
+SYND12EA33D4D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹4174,₹4174,0%,4.2,600,https://placehold.co/400x400,5bf4ff652d974f01a82eeba9ffd639a3,Average product,Quality is decent for the price,9c417849,Sahil
+SYND12EA33D4D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹4174,₹4174,0%,4.2,600,https://placehold.co/400x400,eaffda5c9046434e9b25b7b36dafa0cd,Average product,Could be better but okay,77dffdc3,Neha
+SYND12EA33D4D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹4174,₹4174,0%,4.2,600,https://placehold.co/400x400,ae20fb9fbb0c4afea7653a8d7f418366,Good quality,Could be better but okay,2b008b12,Sahil
+SYND2737A572D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹544,₹680,20%,4.3,1662,https://placehold.co/400x400,2e81ea80bb0a4ca1b5d961e6ba4fae9e,Average product,Could be better but okay,4eef13bd,Karan
+SYND2737A572D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹544,₹680,20%,4.3,1662,https://placehold.co/400x400,c7b2aa59c1264469b6379e0bdffb7fe8,Worth the money,Quality is decent for the price,0213ac18,Riya
+SYN27F56F8211,Water Bottle (Home & Kitchen),Home & Kitchen,₹2718,₹3398,20%,4.1,1664,https://placehold.co/400x400,5ae60750038640ebb2e3a9a509334ed7,Average product,Could be better but okay,9cb54630,Amit
+SYN27F56F8211,Water Bottle (Home & Kitchen),Home & Kitchen,₹2718,₹3398,20%,4.1,1664,https://placehold.co/400x400,56e6c87097ae433bb58249390571c4ed,Worth the money,Quality is decent for the price,4b82d776,Riya
+SYN27F56F8211,Water Bottle (Home & Kitchen),Home & Kitchen,₹2718,₹3398,20%,4.1,1664,https://placehold.co/400x400,c7acbe6aedb44984a9764da0dfc62f89,Good quality,Quality is decent for the price,1e1b05d6,Sahil
+SYN7DABC2F8A2,Water Bottle (Home & Kitchen),Home & Kitchen,₹1030,₹1030,0%,4.4,1160,https://placehold.co/400x400,1000c47217ef41d89f1d2a6ae96df274,Good quality,Quality is decent for the price,87994cb3,Riya
+SYN7DABC2F8A2,Water Bottle (Home & Kitchen),Home & Kitchen,₹1030,₹1030,0%,4.4,1160,https://placehold.co/400x400,c9787eb02f7d4f1c807c3285bd51c8d6,Worth the money,Could be better but okay,009bfd08,Neha
+SYN7DABC2F8A2,Water Bottle (Home & Kitchen),Home & Kitchen,₹1030,₹1030,0%,4.4,1160,https://placehold.co/400x400,a202c52df3284c0c9b805839c1a0a552,Worth the money,Could be better but okay,75c93247,Sahil
+SYN869E1502FE,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹420,₹526,20%,3.7,740,https://placehold.co/400x400,219959cb3a1e4d7a92f06874d1efe5bc,Good quality,Really liked this product,710adf38,Sahil
+SYN869E1502FE,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹420,₹526,20%,3.7,740,https://placehold.co/400x400,050b7d2c43074af686339252a084b7f1,Worth the money,Could be better but okay,942969c8,Amit
+SYN2696EE1AF9,Frying Pan (Home & Kitchen),Home & Kitchen,₹1006,₹1678,40%,4.5,1519,https://placehold.co/400x400,4f4b98b36a9b47adbb78ebca45689a5a,Good quality,Quality is decent for the price,cbacc33e,Karan
+SYN2696EE1AF9,Frying Pan (Home & Kitchen),Home & Kitchen,₹1006,₹1678,40%,4.5,1519,https://placehold.co/400x400,e4cc782bf02f43a6851ef4c6d00897ab,Worth the money,Could be better but okay,2811f9dc,Karan
+SYNFF9CD825B5,Frying Pan (Home & Kitchen),Home & Kitchen,₹3240,₹4050,20%,4.2,514,https://placehold.co/400x400,2ffae1227dc74095ac1fc953edc4aebb,Average product,Could be better but okay,b276479f,Riya
+SYNFF9CD825B5,Frying Pan (Home & Kitchen),Home & Kitchen,₹3240,₹4050,20%,4.2,514,https://placehold.co/400x400,e060ce166c9e442d9b43b185e1fbbeee,Good quality,Could be better but okay,f3456ce9,Neha
+SYN43D5AE8113,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹700,₹1001,30%,4.0,151,https://placehold.co/400x400,e80b7d4c7c564272aefc340914acac00,Good quality,Really liked this product,0b1af0ff,Karan
+SYNA14A026214,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1250,₹1389,10%,4.1,1391,https://placehold.co/400x400,1b54ab094d1d42c5a02daf3cb4d0629f,Average product,Quality is decent for the price,2fe841de,Riya
+SYN715902040E,Water Bottle (Home & Kitchen),Home & Kitchen,₹1931,₹2414,20%,3.7,1384,https://placehold.co/400x400,3036cc6e2af244bbbc31730fee4aec86,Average product,Quality is decent for the price,e481ecfd,Sahil
+SYN4F0F31D3B3,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1360,₹1944,30%,4.4,1540,https://placehold.co/400x400,5688a14b3b3842f1b8aca3a667eb3212,Worth the money,Could be better but okay,3c4d5e59,Amit
+SYN4F0F31D3B3,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1360,₹1944,30%,4.4,1540,https://placehold.co/400x400,05f4f3278ae34b0a8008af581052d37f,Worth the money,Quality is decent for the price,1c0fc11b,Sahil
+SYN4F0F31D3B3,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1360,₹1944,30%,4.4,1540,https://placehold.co/400x400,f8a125b96722432e8c18acf7e1bf713e,Worth the money,Really liked this product,9cc2c0ec,Sahil
+SYN32C6C89894,Water Bottle (Home & Kitchen),Home & Kitchen,₹1231,₹2052,40%,3.9,1574,https://placehold.co/400x400,f688c0cd7ee542fdb105c887c35cbb9c,Worth the money,Could be better but okay,435600e0,Riya
+SYN32C6C89894,Water Bottle (Home & Kitchen),Home & Kitchen,₹1231,₹2052,40%,3.9,1574,https://placehold.co/400x400,6b806d0a0ae449248a80ceaacb787fcb,Good quality,Quality is decent for the price,db9d4ec8,Neha
+SYN90798C34A5,Frying Pan (Home & Kitchen),Home & Kitchen,₹1736,₹2170,20%,3.6,149,https://placehold.co/400x400,96598383d9f64a87990cd7aa131d171a,Worth the money,Really liked this product,d158984a,Riya
+SYN90798C34A5,Frying Pan (Home & Kitchen),Home & Kitchen,₹1736,₹2170,20%,3.6,149,https://placehold.co/400x400,3aa97ff993ed4301b9c512fa18993735,Average product,Quality is decent for the price,e148004d,Riya
+SYN90798C34A5,Frying Pan (Home & Kitchen),Home & Kitchen,₹1736,₹2170,20%,3.6,149,https://placehold.co/400x400,795c4c502019420abdb30fe27d7f4d84,Average product,Quality is decent for the price,366ec9ed,Riya
+SYNF3FECCB72B,Frying Pan (Home & Kitchen),Home & Kitchen,₹1622,₹2318,30%,4.3,1101,https://placehold.co/400x400,593fb03d15794b71b38c9e78ff12b7db,Average product,Really liked this product,6d433855,Karan
+SYNF3FECCB72B,Frying Pan (Home & Kitchen),Home & Kitchen,₹1622,₹2318,30%,4.3,1101,https://placehold.co/400x400,90b6e61170504beda639270bfe1ff120,Worth the money,Really liked this product,90d69078,Amit
+SYNF3FECCB72B,Frying Pan (Home & Kitchen),Home & Kitchen,₹1622,₹2318,30%,4.3,1101,https://placehold.co/400x400,b6ac0e6bc8bf4966bc6f8d7af56216cf,Good quality,Really liked this product,7cf14769,Sahil
+SYN7C5EA9B16D,Frying Pan (Home & Kitchen),Home & Kitchen,₹746,₹829,10%,4.4,1526,https://placehold.co/400x400,7fa10437feaa4d59a8fe227ca9951606,Good quality,Quality is decent for the price,d17bd9a1,Sahil
+SYN7C5EA9B16D,Frying Pan (Home & Kitchen),Home & Kitchen,₹746,₹829,10%,4.4,1526,https://placehold.co/400x400,78d13921dafe4d44bd4b60e7dc797973,Average product,Could be better but okay,06d39ce2,Riya
+SYNF4130B0799,Water Bottle (Home & Kitchen),Home & Kitchen,₹1189,₹1322,10%,4.8,1484,https://placehold.co/400x400,eabf7439ff9c4b378fdec2ad16ed9791,Average product,Could be better but okay,3fd340d6,Neha
+SYNF4130B0799,Water Bottle (Home & Kitchen),Home & Kitchen,₹1189,₹1322,10%,4.8,1484,https://placehold.co/400x400,f4e00647eed940278bffb51886a7383e,Good quality,Really liked this product,3c69b269,Riya
+SYN799619ECAB,Water Bottle (Home & Kitchen),Home & Kitchen,₹1335,₹1335,0%,4.0,1611,https://placehold.co/400x400,d32284d281d44ece9b60b9263187e9ee,Worth the money,Quality is decent for the price,363d7b6f,Sahil
+SYN799619ECAB,Water Bottle (Home & Kitchen),Home & Kitchen,₹1335,₹1335,0%,4.0,1611,https://placehold.co/400x400,2e9c42b3ce9444ada71c9731274fe0d3,Worth the money,Really liked this product,2670f270,Neha
+SYN799619ECAB,Water Bottle (Home & Kitchen),Home & Kitchen,₹1335,₹1335,0%,4.0,1611,https://placehold.co/400x400,a12d3a62d532424b9a743aaf51ab41c4,Worth the money,Really liked this product,cb92f305,Riya
+SYN8B6BF8562E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1697,₹2122,20%,4.5,1222,https://placehold.co/400x400,c657634950fd4475be7f93bc1ed69764,Average product,Could be better but okay,fdd9f578,Neha
+SYN8B6BF8562E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1697,₹2122,20%,4.5,1222,https://placehold.co/400x400,e6f153d10ba04707bc79e97fdc857c39,Good quality,Really liked this product,c809aa89,Riya
+SYN8B6BF8562E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1697,₹2122,20%,4.5,1222,https://placehold.co/400x400,6c16097bb1dd4299b1fcc17fad52f77f,Worth the money,Really liked this product,ac05dbce,Sahil
+SYN1EA1D575AF,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2389,₹3983,40%,3.8,1187,https://placehold.co/400x400,dafd9fd6e0a04e6fbd400acc734ab6f1,Worth the money,Could be better but okay,dbb6cec6,Neha
+SYN1EA1D575AF,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2389,₹3983,40%,3.8,1187,https://placehold.co/400x400,aac71aba9758441197eb54217a1da41a,Worth the money,Quality is decent for the price,31cb7188,Riya
+SYN1EA1D575AF,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2389,₹3983,40%,3.8,1187,https://placehold.co/400x400,2a25270ca1684463810a4456f574de49,Worth the money,Really liked this product,fc21a35f,Sahil
+SYN2CC7C9A7AA,Frying Pan (Home & Kitchen),Home & Kitchen,₹640,₹800,20%,4.0,1024,https://placehold.co/400x400,42369995ba9448e8a8260e350cd8e3a0,Worth the money,Really liked this product,55338836,Amit
+SYN2CC7C9A7AA,Frying Pan (Home & Kitchen),Home & Kitchen,₹640,₹800,20%,4.0,1024,https://placehold.co/400x400,bd2d6dbe0b214c2895343e6a2fc551a2,Average product,Could be better but okay,7ef3c4f1,Neha
+SYN2CC7C9A7AA,Frying Pan (Home & Kitchen),Home & Kitchen,₹640,₹800,20%,4.0,1024,https://placehold.co/400x400,237847e192a64c828dbbaf8177770db9,Worth the money,Could be better but okay,00898ad2,Neha
+SYN579A6B547D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2445,₹4075,40%,4.0,1141,https://placehold.co/400x400,88d626f3d7e84454b3def5cfd632ccf1,Average product,Could be better but okay,4e9a3ccb,Sahil
+SYN579A6B547D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2445,₹4075,40%,4.0,1141,https://placehold.co/400x400,d3de77bcbd274f3c83b9c9f47fc7a7f5,Worth the money,Quality is decent for the price,373d0945,Amit
+SYN579A6B547D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2445,₹4075,40%,4.0,1141,https://placehold.co/400x400,53126650bc6e4937892483f586f3ca33,Good quality,Really liked this product,caa3d5dc,Neha
+SYN7CD4778970,Water Bottle (Home & Kitchen),Home & Kitchen,₹762,₹1271,40%,3.7,1362,https://placehold.co/400x400,8231d5e57d704435a5350708a33b7355,Average product,Could be better but okay,4d31d651,Riya
+SYN15E8E2370E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1361,₹2269,40%,3.5,1254,https://placehold.co/400x400,161d8ef912da4fe1a622ff2f5efa22ad,Average product,Could be better but okay,94c9f58a,Amit
+SYN15E8E2370E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1361,₹2269,40%,3.5,1254,https://placehold.co/400x400,a2b003ced06d4182ad06f8de8c13a9a1,Average product,Quality is decent for the price,6b6ef129,Amit
+SYN15E8E2370E,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹1361,₹2269,40%,3.5,1254,https://placehold.co/400x400,684a3d9725fa46349b521f992046561f,Good quality,Quality is decent for the price,ab168033,Karan
+SYN5073E222E8,Water Bottle (Home & Kitchen),Home & Kitchen,₹2871,₹3190,10%,4.2,186,https://placehold.co/400x400,b5c6415e013c436f9753fffee7ec7ee3,Worth the money,Could be better but okay,e1cbf244,Amit
+SYN57C88AF10D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2023,₹2248,10%,3.7,1987,https://placehold.co/400x400,538f4a30278d4c188b885d8fde3ad139,Average product,Quality is decent for the price,ad082900,Neha
+SYN57C88AF10D,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2023,₹2248,10%,3.7,1987,https://placehold.co/400x400,d1600bcbf80f4c038e179ce6fc5c4c93,Worth the money,Really liked this product,aeaf61d7,Riya
+SYN2C6FCD69F1,Water Bottle (Home & Kitchen),Home & Kitchen,₹3311,₹3679,10%,4.0,92,https://placehold.co/400x400,35df275ee9c645a985e102e1f7381e66,Average product,Could be better but okay,922eafb5,Riya
+SYN2C6FCD69F1,Water Bottle (Home & Kitchen),Home & Kitchen,₹3311,₹3679,10%,4.0,92,https://placehold.co/400x400,2a2b142dee2444e396b9e1a303f8d54c,Worth the money,Really liked this product,be48513c,Karan
+SYN9C671E874F,Frying Pan (Home & Kitchen),Home & Kitchen,₹3846,₹3846,0%,4.1,670,https://placehold.co/400x400,62384594060b47c5ad81e36de659aa50,Worth the money,Really liked this product,b166f410,Amit
+SYN9C671E874F,Frying Pan (Home & Kitchen),Home & Kitchen,₹3846,₹3846,0%,4.1,670,https://placehold.co/400x400,07c5da67cb7045d1af580afbdbccb432,Worth the money,Could be better but okay,4a8bd916,Sahil
+SYN9C671E874F,Frying Pan (Home & Kitchen),Home & Kitchen,₹3846,₹3846,0%,4.1,670,https://placehold.co/400x400,c471112e9ce44f919ccb2c1e7279b39b,Worth the money,Could be better but okay,0d04cf15,Karan
+SYN608590388E,Frying Pan (Home & Kitchen),Home & Kitchen,₹4329,₹4810,10%,4.4,491,https://placehold.co/400x400,d4a89b81fed14cc3959b8a59c381b4e6,Good quality,Could be better but okay,298ff4d5,Karan
+SYN608590388E,Frying Pan (Home & Kitchen),Home & Kitchen,₹4329,₹4810,10%,4.4,491,https://placehold.co/400x400,db720503d2f44316a72eb2c11ee28d93,Good quality,Really liked this product,930cffdc,Karan
+SYNF0E85AD079,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2422,₹3461,30%,4.5,91,https://placehold.co/400x400,37378a5d99c7460da42f603b9aa11d4d,Worth the money,Could be better but okay,58ea3fed,Amit
+SYNF0E85AD079,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2422,₹3461,30%,4.5,91,https://placehold.co/400x400,fe69e7860a3941c68de479113cb4989f,Average product,Quality is decent for the price,3a6137b3,Amit
+SYNF0E85AD079,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2422,₹3461,30%,4.5,91,https://placehold.co/400x400,fe27e901fb7d49cb84c614b7065af4c3,Good quality,Could be better but okay,31db4485,Amit
+SYNA1993B187D,Water Bottle (Home & Kitchen),Home & Kitchen,₹992,₹1240,20%,4.3,1655,https://placehold.co/400x400,5a9c7a2729ec4ecb8d5c5897e09f8c09,Average product,Quality is decent for the price,56d3a8b7,Sahil
+SYNA1993B187D,Water Bottle (Home & Kitchen),Home & Kitchen,₹992,₹1240,20%,4.3,1655,https://placehold.co/400x400,095c9305f9024dcd8cfef9a9cda4bd24,Good quality,Quality is decent for the price,7a7c64fe,Sahil
+SYNA1993B187D,Water Bottle (Home & Kitchen),Home & Kitchen,₹992,₹1240,20%,4.3,1655,https://placehold.co/400x400,c3d103a2d8764b80be3079b3bed54fcd,Worth the money,Quality is decent for the price,3b4e733e,Neha
+SYN0389065EF5,Frying Pan (Home & Kitchen),Home & Kitchen,₹1264,₹1807,30%,4.2,672,https://placehold.co/400x400,bde8f88c960e4512ac9b3ef810046533,Average product,Really liked this product,b8bb5a8e,Sahil
+SYNCB689F3B2A,Frying Pan (Home & Kitchen),Home & Kitchen,₹1116,₹1116,0%,4.3,577,https://placehold.co/400x400,aa2a5066f04f421d89003ee769a0aa9a,Average product,Could be better but okay,68a41888,Riya
+SYNE9640CC743,Water Bottle (Home & Kitchen),Home & Kitchen,₹1282,₹1282,0%,3.6,888,https://placehold.co/400x400,cff4ffe900a347d6a7557841a0ca2c57,Worth the money,Could be better but okay,be0dec80,Riya
+SYND41ABF84F5,Water Bottle (Home & Kitchen),Home & Kitchen,₹889,₹1482,40%,4.5,1334,https://placehold.co/400x400,47afbf312fc341a1a190a56bc94b3b72,Average product,Could be better but okay,590d5d71,Karan
+SYND41ABF84F5,Water Bottle (Home & Kitchen),Home & Kitchen,₹889,₹1482,40%,4.5,1334,https://placehold.co/400x400,f71e83c757404acf892ba57ff682f66c,Average product,Quality is decent for the price,96c64427,Sahil
+SYNA4A6A8E065,Frying Pan (Home & Kitchen),Home & Kitchen,₹1663,₹1663,0%,3.7,757,https://placehold.co/400x400,985916c83612421f8277b4b9dfa2bb45,Good quality,Quality is decent for the price,48b846f5,Karan
+SYNA4A6A8E065,Frying Pan (Home & Kitchen),Home & Kitchen,₹1663,₹1663,0%,3.7,757,https://placehold.co/400x400,d8398515d1764e4cafbdb1cb4be1e791,Good quality,Really liked this product,e6ba8285,Riya
+SYN9369B90EAC,Mixer Grinder (Home & Kitchen),Home & Kitchen,₹2895,₹3217,10%,4.5,1512,https://placehold.co/400x400,caa67a63d0f04639a427bfd3d39cd73f,Worth the money,Really liked this product,a0f92dda,Sahil
+SYNBD03FB90D2,Frying Pan (Home & Kitchen),Home & Kitchen,₹1001,₹1001,0%,3.6,445,https://placehold.co/400x400,566efb29c53c4d88ae233c96dfc41042,Average product,Quality is decent for the price,c9dc8724,Amit
+SYNBD03FB90D2,Frying Pan (Home & Kitchen),Home & Kitchen,₹1001,₹1001,0%,3.6,445,https://placehold.co/400x400,3238a72e236f4ab383e6afc2335f3074,Average product,Really liked this product,06408a71,Neha
+SYNBD03FB90D2,Frying Pan (Home & Kitchen),Home & Kitchen,₹1001,₹1001,0%,3.6,445,https://placehold.co/400x400,a1b221b2f2e34d8c978fcad14ee77a8e,Good quality,Really liked this product,21cdb65c,Karan

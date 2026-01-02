@@ -1,0 +1,412 @@
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+  background: #fafafa;
+}
+
+/* STATES */
+.state {
+  text-align: center;
+  padding: 60px;
+  color: #6b7280;
+}
+
+/* BACK */
+.back {
+  background: none;
+  border: none;
+  font-weight: 600;
+  color: #4f46e5;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+/* HEADER */
+.header h1 {
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.header p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status {
+  color: #059669;
+  font-weight: 700;
+}
+
+/* DIVIDER */
+.divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #d1d5db,
+    transparent
+  );
+  margin: 32px 0;
+}
+
+/* SECTIONS */
+section h2 {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 18px;
+}
+
+/* ITEM ROW */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.qty {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.item strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+}
+
+/* TOTAL */
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 900;
+  color: #111827;
+}
+
+/* FOOT NOTE */
+.note {
+  margin-top: 36px;
+  font-size: 14px;
+  color: #4b5563;
+  text-align: center;
+}
+/* =========================
+   ORDER STATUS TIMELINE
+========================= */
+
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 36px 0 44px;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+.step {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  flex: 1;
+}
+
+.circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f3f4f6;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.step span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+/* DONE STEPS */
+.done .circle {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.done span {
+  color: #166534;
+}
+
+/* =========================
+   RETURN REQUEST SECTION
+========================= */
+
+.returnBox {
+  margin-top: 40px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+/* Request Return button */
+.returnBtn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #d5d9d9;
+  background: #ffd814;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.returnBtn:hover {
+  background: #f7ca00;
+}
+
+/* Return form */
+.returnForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Dropdown + textarea */
+.returnForm select,
+.returnForm textarea {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.returnForm textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Actions row */
+.returnActions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Submit */
+.returnActions button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #111827;
+  color: white;
+  font-weight: 600;
+}
+
+/* Cancel */
+.cancel {
+  background: #e5e7eb !important;
+  color: #111827 !important;
+}
+
+/* Status message */
+.returnStatus {
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #059669;
+}
+/* =========================
+   RETURN REQUEST SECTION
+========================= */
+
+.returnBox {
+  margin-top: 36px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+/* ---------- BUTTON ---------- */
+
+.returnBtn {
+  background: #111827;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.returnBtn:hover {
+  background: #000;
+}
+
+/* ---------- FORM ---------- */
+
+.returnForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.returnForm select,
+.returnForm textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.returnForm textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* ---------- ACTIONS ---------- */
+
+.returnActions {
+  display: flex;
+  gap: 12px;
+}
+
+.returnActions button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.returnActions button:first-child {
+  background: #111827;
+  color: white;
+}
+
+.returnActions button:first-child:hover {
+  background: #000;
+}
+
+.cancel {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.cancel:hover {
+  background: #d1d5db;
+}
+
+/* ---------- STATUS BOX ---------- */
+
+.returnStatusBox {
+  background: #ffffff;
+  padding: 16px 18px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.returnStatusBox h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ---------- STATUS COLORS ---------- */
+
+.pending {
+  color: #ca8a04;
+  font-weight: 700;
+}
+
+.approved {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.rejected {
+  color: #dc2626;
+  font-weight: 700;
+}
+.invoiceBtn {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 16px;
+  background: #111827;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.invoiceBtn:hover {
+  background: #000000;
+}
+/* =========================
+   PRICE BREAKUP (GST)
+========================= */
+
+.priceBox {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.priceBox .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.priceBox .row span:last-child {
+  font-weight: 500;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #d1d5db;
+  font-size: 16px;
+}
+
+.totalRow strong {
+  color: #111827;
+}

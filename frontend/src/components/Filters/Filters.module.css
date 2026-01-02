@@ -1,0 +1,205 @@
+/* =====================================================
+   FILTER SIDEBAR – CLEAN ECOMMERCE STYLE
+===================================================== */
+
+.filters {
+  position: sticky;
+  top: 100px;
+
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 18px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* =====================================================
+   FILTER TITLE
+===================================================== */
+
+.filterTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 18px;
+}
+
+/* =====================================================
+   FILTER BLOCKS
+===================================================== */
+
+.filterBlock {
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.filterBlock:last-child {
+  border-bottom: none;
+}
+
+.filterLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+/* =====================================================
+   PRICE RANGE
+===================================================== */
+
+.priceValues {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 6px 0;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+/* =====================================================
+   CHECKBOX / RADIO
+===================================================== */
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+
+  font-size: 13px;
+  color: #374151;
+  cursor: pointer;
+}
+
+.checkbox:hover {
+  color: #111827;
+}
+
+.checkbox input {
+  accent-color: #2563eb;
+}
+
+/* =====================================================
+   APPLY BUTTON (IF USED)
+===================================================== */
+
+.applyBtn {
+  margin-top: 10px;
+  padding: 10px 16px;
+
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.applyBtn:hover {
+  background: #1d4ed8;
+}
+
+/* =====================================================
+   CLEAR FILTERS
+===================================================== */
+
+.clearBtn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 10px;
+
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+
+  background: #f9fafb;
+  color: #111827;
+
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  background: #f3f4f6;
+}
+
+/* =====================================================
+   MUTED TEXT
+===================================================== */
+
+.muted {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* =====================================================
+   SORT BAR – TOOLBAR STYLE (NOT CHIP)
+===================================================== */
+
+.sortBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+
+  padding: 8px 12px;
+}
+
+.sortBar span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.sortBar select {
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.checkbox input:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.checkbox input:disabled + span,
+.checkbox input:disabled ~ span {
+  opacity: 0.65;
+}
+.filterBlock {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 8px;
+}
+.filterLabel {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+}
+.checkbox:hover {
+  background: #f8fafc;
+  border-radius: 6px;
+  padding-left: 6px;
+}

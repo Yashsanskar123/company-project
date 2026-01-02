@@ -1,0 +1,44 @@
+{
+  "B076B8G5D8": [
+    {
+      "product_id": "B07JF9B592",
+      "confidence": 1.0,
+      "lift": 37.2
+    }
+  ],
+  "B07JF9B592": [
+    {
+      "product_id": "B076B8G5D8",
+      "confidence": 1.0,
+      "lift": 37.2
+    }
+  ],
+  "B08PFSZ7FH": [
+    {
+      "product_id": "B08LHTJTBB",
+      "confidence": 1.0,
+      "lift": 37.2
+    }
+  ],
+  "B08LHTJTBB": [
+    {
+      "product_id": "B08PFSZ7FH",
+      "confidence": 0.8,
+      "lift": 37.2
+    }
+  ],
+  "B08VJFYH6N": [
+    {
+      "product_id": "B09VL9KFDB",
+      "confidence": 1.0,
+      "lift": 46.5
+    }
+  ],
+  "B09VL9KFDB": [
+    {
+      "product_id": "B08VJFYH6N",
+      "confidence": 1.0,
+      "lift": 46.5
+    }
+  ]
+}

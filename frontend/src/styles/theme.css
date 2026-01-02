@@ -1,0 +1,14 @@
+:root {
+  --bg-main: #f8f9fb;
+  --bg-white: #ffffff;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --accent: #2563eb;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-sm: 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-md: 0 10px 30px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,446 @@
+/* =====================================================
+   GLOBAL AMBIENT BACKGROUND
+===================================================== */
+
+body {
+  background:
+    radial-gradient(
+      1200px 800px at 15% -10%,
+      rgba(99,102,241,0.08),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 600px at 85% 10%,
+      rgba(34,211,238,0.08),
+      transparent 55%
+    ),
+    radial-gradient(
+      700px 500px at 50% 90%,
+      rgba(168,85,247,0.06),
+      transparent 60%
+    );
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.hero {
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  padding: 60px 2.5rem 40px;
+  margin-top: 0;
+}
+
+.content {
+  max-width: 760px;
+}
+
+.heroTitle {
+  font-size: 66px;
+  font-weight: 800;
+  line-height: 1.03;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroText {
+  font-size: 18px;
+  color: var(--text-light);
+  line-height: 1.75;
+  margin-bottom: 48px;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.actions {
+  display: flex;
+  gap: 20px;
+}
+
+.primaryBtn {
+  padding: 16px 36px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 16px 36px rgba(99,102,241,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px rgba(99,102,241,0.45);
+}
+
+.secondaryBtn {
+  padding: 16px 36px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 999px;
+  background-color: rgba(255,255,255,0.65);
+  color: var(--text-dark);
+  border: 1px solid rgba(0,0,0,0.08);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+.secondaryBtn:hover {
+  background-color: rgba(255,255,255,0.9);
+}
+
+/* =====================================================
+   SECTION TITLES
+===================================================== */
+
+.sectionTitle {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+/* =====================================================
+   CATEGORIES
+===================================================== */
+
+.categories {
+  margin-top: 64px;
+  padding: 0 2.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  margin-top: 56px;
+}
+
+/* Category cards */
+.grid > * {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 28px 26px;
+  cursor: pointer;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,0.95),
+      rgba(255,255,255,0.75)
+    );
+  box-shadow:
+    0 24px 50px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid > *:hover {
+  transform: translateY(-14px) scale(1.04);
+  box-shadow: 0 40px 80px rgba(99,102,241,0.25);
+}
+
+/* Category gradient overlay */
+.grid > *::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.9;
+}
+
+.grid > * > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Category colors */
+.grid > *:nth-child(6n + 1)::before {
+  background: linear-gradient(135deg, rgba(99,102,241,0.28), rgba(165,180,252,0.38));
+}
+.grid > *:nth-child(6n + 2)::before {
+  background: linear-gradient(135deg, rgba(34,211,238,0.28), rgba(153,246,228,0.38));
+}
+.grid > *:nth-child(6n + 3)::before {
+  background: linear-gradient(135deg, rgba(244,114,182,0.28), rgba(251,207,232,0.38));
+}
+.grid > *:nth-child(6n + 4)::before {
+  background: linear-gradient(135deg, rgba(251,191,36,0.28), rgba(254,215,170,0.38));
+}
+.grid > *:nth-child(6n + 5)::before {
+  background: linear-gradient(135deg, rgba(168,85,247,0.28), rgba(216,180,254,0.38));
+}
+.grid > *:nth-child(6n + 6)::before {
+  background: linear-gradient(135deg, rgba(34,197,94,0.28), rgba(187,247,208,0.38));
+}
+
+/* =====================================================
+   PRODUCTS SECTION
+===================================================== */
+
+.products {
+  margin-top: 160px;
+  padding: 0 2.5rem;
+}
+
+.productsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-bottom: 36px;
+}
+
+/* =====================================================
+   FILTER BAR
+===================================================== */
+
+.filters {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.7),
+      rgba(255,255,255,0.35)
+    );
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 50px rgba(0,0,0,0.1);
+}
+
+.filters select {
+  appearance: none;
+  border: none;
+  outline: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  color: #0f172a;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+.filters select:hover {
+  transform: translateY(-2px);
+}
+
+/* =====================================================
+   FEATURED SPOTLIGHT
+===================================================== */
+
+.featuredMain {
+  position: relative;
+  margin-bottom: 56px;
+  border-radius: 28px;
+  overflow: hidden;
+  transform: scale(1.02);
+}
+
+.featuredMain::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: linear-gradient(
+    135deg,
+    rgba(99,102,241,0.35),
+    rgba(34,211,238,0.35)
+  );
+  filter: blur(40px);
+  opacity: 0.65;
+  z-index: -1;
+}
+
+.featuredMain {
+  position: relative; /* IMPORTANT */
+}
+
+.featuredBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(99,102,241,0.95),
+    rgba(34,211,238,0.95)
+  );
+
+  color: white;
+
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.25),
+    0 0 20px rgba(99,102,241,0.35);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Small featured grid */
+.featuredGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 36px;
+  margin-top: 32px;
+}
+
+/* =====================================================
+   VIEW ALL CTA
+===================================================== */
+
+.viewAllWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 56px;
+}
+
+.viewAllBtn {
+  padding: 15px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+  box-shadow: 0 18px 40px rgba(99,102,241,0.35);
+}
+
+.viewAllBtn:hover {
+  transform: translateY(-4px);
+}
+
+/* =====================================================
+   SKELETON LOADERS
+===================================================== */
+
+.productSkeleton,
+.categorySkeleton {
+  border-radius: 22px;
+  background: linear-gradient(
+    90deg,
+    #e5e7eb 25%,
+    #f3f4f6 37%,
+    #e5e7eb 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.productSkeleton {
+  height: 340px;
+}
+
+.categorySkeleton {
+  height: 160px;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+:global(.dark) .sectionTitle {
+  color: #e5e7eb;
+}
+
+:global(.dark) .grid > *,
+:global(.dark) .featuredMain > * {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(30,41,59,0.95),
+      rgba(15,23,42,0.95)
+    );
+}
+
+:global(.dark) .filters {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(30,41,59,0.75),
+      rgba(15,23,42,0.75)
+    );
+}
+
+:global(.dark) .filters select {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+/* =========================================
+   SAFE BACKGROUND GLOW (PATCH ONLY)
+   DOES NOT OVERRIDE EXISTING STYLES
+========================================= */
+
+:global(body) {
+  background:
+    radial-gradient(
+      1200px 800px at 15% -10%,
+      rgba(99,102,241,0.12),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 600px at 85% 10%,
+      rgba(34,211,238,0.12),
+      transparent 55%
+    ),
+    radial-gradient(
+      700px 500px at 50% 90%,
+      rgba(168,85,247,0.10),
+      transparent 60%
+    ),
+    #f9fafb;
+}
+
+/* =====================================================
+   HOME GREETING (SOFT & PREMIUM)
+===================================================== */
+
+/* =====================================================
+   HOME GREETING (CONNECTED TO HERO)
+===================================================== */
+
+.greeting {
+  font-size: 18px;                 /* 👈 readable & confident */
+  font-weight: 600;
+  letter-spacing: 0.2px;
+
+  margin-bottom: 22px;             /* 👈 breathing space */
+
+  /* 👇 soft gradient – same family as hero */
+  background: linear-gradient(
+    135deg,
+    rgba(99,102,241,0.85),
+    rgba(34,211,238,0.85)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  opacity: 0.95;
+}
+

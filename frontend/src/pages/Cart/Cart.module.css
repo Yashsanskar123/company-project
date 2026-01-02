@@ -1,0 +1,246 @@
+/* =====================================================
+   PAGE LAYOUT
+===================================================== */
+
+.layout {
+  max-width: 1200px;
+  margin: 48px auto 80px;
+  padding: 0 24px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* =====================================================
+   CART LIST
+===================================================== */
+
+.list h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: var(--text-dark);
+}
+
+/* Individual cart item */
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 24px;
+
+  padding: 20px 24px;
+  margin-bottom: 16px;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #f9fafb
+  );
+
+  border-radius: var(--radius-md);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 50px rgba(0,0,0,0.12);
+}
+
+/* Product info */
+.info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-dark);
+}
+
+.info p {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* =====================================================
+   QUANTITY CONTROLS
+===================================================== */
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controls span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.controls button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background 0.2s ease, border 0.2s ease;
+}
+
+.controls button:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+/* =====================================================
+   REMOVE BUTTON
+===================================================== */
+
+.remove {
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #dc2626;
+  cursor: pointer;
+}
+
+.remove:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   SUMMARY CARD
+===================================================== */
+
+.summary {
+  position: sticky;
+  top: 32px;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #f8fafc
+  );
+
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+
+  box-shadow: 0 24px 60px rgba(0,0,0,0.12);
+}
+
+.summary h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-dark);
+}
+
+/* Summary rows */
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 14px;
+  color: var(--text-dark);
+}
+
+.row:last-of-type {
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+/* =====================================================
+   CHECKOUT BUTTON
+===================================================== */
+
+.checkout {
+  width: 100%;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: 600;
+
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+
+  box-shadow: 0 18px 40px rgba(99,102,241,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.checkout:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 26px 60px rgba(99,102,241,0.45);
+}
+
+/* =====================================================
+   EMPTY CART STATE
+===================================================== */
+
+.empty {
+  max-width: 480px;
+  margin: 120px auto;
+  text-align: center;
+}
+
+.empty h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.empty p {
+  font-size: 15px;
+  color: var(--text-light);
+  margin-bottom: 28px;
+}
+
+.cta {
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+
+  box-shadow: 0 16px 36px rgba(99,102,241,0.35);
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+
+  .item {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .controls {
+    justify-content: flex-start;
+  }
+}
